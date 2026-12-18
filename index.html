@@ -1,0 +1,2634 @@
+<!DOCTYPE html>
+<html lang="en-NZ">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kākāpō's Advanced Global Sports Science Journey</title>
+    <!-- Tailwind CSS CDN for responsive utility styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Tone.js CDN for synthesized, zero-external-URL sound effects and ambient music -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/tone/14.8.49/Tone.js"></script>
+    <!-- Macron-verified Gold Master Typography: Lora (700) for warm headings + Inter for crisp mobile UI -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800&family=Lora:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+    <style>
+        /* =====================================================================
+           GOLD MASTER KĀKĀPŌ GLOBAL SPORTS SCIENCE STYLESHEET (AGES 10-12)
+           - Macron-safe Lora 700 + Inter lock (zero synthetic bold clipping)
+           - Pounamu Turf / Fern-Mist calming low-glare backdrop (#ecf7f2)
+           - QA Phase 6 smartphone vertical scroll hygiene (touch-action: pan-y)
+           ===================================================================== */
+        html, body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background-color: #ecf7f2;
+            position: fixed;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            user-select: none;
+            -webkit-user-select: none;
+            overscroll-behavior-y: none;
+            touch-action: pan-y !important;
+        }
+
+        /* Macron-Verified Heading Lock: prevents fallback substitution & top-edge clipping */
+        h1, h2, h3, .serif-heading {
+            font-family: 'Lora', Georgia, serif;
+            font-weight: 700 !important;
+            font-synthesis: none;
+            line-height: 1.25;
+            letter-spacing: -0.015em;
+        }
+
+        /* Subtle Botanical / Sports Field Sanctuary Grid */
+        .sanctuary-grid {
+            background-image:
+                radial-gradient(circle at center, rgba(16, 185, 129, 0.14) 2px, transparent 2px),
+                linear-gradient(to right, rgba(5, 150, 105, 0.06) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(5, 150, 105, 0.06) 1px, transparent 1px);
+            background-size: 40px 40px;
+            z-index: 0;
+        }
+
+        /* Gentle ambient animations */
+        .animate-float {
+            animation: float 4s ease-in-out infinite;
+            transform-origin: bottom center;
+        }
+        @keyframes float {
+            0% { transform: translateY(0px) scale(1) rotate(-1deg); }
+            50% { transform: translateY(-10px) scale(1.02) rotate(1deg); }
+            100% { transform: translateY(0px) scale(1) rotate(-1deg); }
+        }
+
+        .animate-bounce-fast {
+            animation: bounce-fast 0.55s ease-in-out infinite;
+        }
+        @keyframes bounce-fast {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-18px) scale(1.05); }
+        }
+
+        .animate-pulse-glow {
+            animation: pulse-glow 2.5s infinite alternate;
+        }
+        @keyframes pulse-glow {
+            0% { box-shadow: 0 0 14px rgba(16, 185, 129, 0.28); }
+            100% { box-shadow: 0 0 32px rgba(14, 165, 233, 0.45); }
+        }
+
+        .animate-next-pulse {
+            animation: next-pulse 1.6s ease-in-out infinite;
+        }
+        @keyframes next-pulse {
+            0%, 100% { transform: scale(1); box-shadow: 0 6px 0px #065f46, 0 0 0 0 rgba(16, 185, 129, 0.5); }
+            50% { transform: scale(1.025); box-shadow: 0 6px 0px #065f46, 0 0 0 12px rgba(16, 185, 129, 0); }
+        }
+
+        /* Tactile game buttons with pan-y scroll safety */
+        .game-btn {
+            box-shadow: 0 5px 0px rgba(6, 95, 70, 0.18);
+            transition: transform 0.12s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.12s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.2s ease;
+            touch-action: pan-y !important;
+        }
+        .game-btn:active:not(:disabled) {
+            transform: translateY(3px) !important;
+            box-shadow: 0 2px 0px rgba(0, 0, 0, 0.15) !important;
+        }
+        .level-locked {
+            filter: grayscale(100%) opacity(0.62);
+            pointer-events: none;
+        }
+
+        /* Gentle shake for wrong-answer cue (diagnostic, never harsh) */
+        .error-shake {
+            animation: shake 0.42s cubic-bezier(.36, .07, .19, .97) both;
+        }
+        @keyframes shake {
+            10%, 90% { transform: translate3d(-2px, 0, 0); }
+            20%, 80% { transform: translate3d(4px, 0, 0); }
+            30%, 50%, 70% { transform: translate3d(-6px, 0, 0); }
+            40%, 60% { transform: translate3d(6px, 0, 0); }
+        }
+
+        /* Screen slide transitions */
+        .screen-container {
+            transition: transform 0.55s cubic-bezier(0.34, 1.36, 0.64, 1), opacity 0.4s ease-in-out;
+        }
+        .slide-in-right { transform: translateX(0%); opacity: 1; pointer-events: auto; }
+        .slide-out-left { transform: translateX(-100%); opacity: 0; pointer-events: none; }
+        .slide-out-right { transform: translateX(100%); opacity: 0; pointer-events: none; }
+
+        /* Confetti particles */
+        .particle {
+            position: fixed;
+            pointer-events: none;
+            animation: pop 0.95s cubic-bezier(0.25, 1, 0.5, 1) forwards;
+            z-index: 100;
+            font-size: 2rem;
+        }
+        @keyframes pop {
+            0% { transform: translate(-50%, -50%) scale(0.5); opacity: 1; }
+            100% { transform: translate(var(--tx), var(--ty)) scale(1.45) rotate(var(--rot)); opacity: 0; }
+        }
+
+        /* Mastery-driven progress stars + active question ring for clear replays */
+        .star-filled {
+            filter: grayscale(0%) opacity(1) drop-shadow(0 0 5px rgba(245, 158, 11, 0.8));
+            transform: scale(1.1);
+            transition: all 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+        .star-empty {
+            filter: grayscale(100%) opacity(0.35);
+            transform: scale(0.88);
+            transition: all 0.25s;
+        }
+        .star-current {
+            border-radius: 9999px;
+            box-shadow: 0 0 0 2px #059669;
+            padding: 1px;
+        }
+
+        /* Smartphone Scroll System (height decoupled so modals hug content cleanly) */
+        .scroll-area {
+            -webkit-overflow-scrolling: touch;
+            overscroll-behavior-y: contain;
+            touch-action: pan-y !important;
+            overflow-y: auto;
+            overflow-x: hidden;
+        }
+        .scroll-area * {
+            touch-action: pan-y !important;
+        }
+        .scroll-area::-webkit-scrollbar { width: 8px; }
+        .scroll-area::-webkit-scrollbar-track { background: rgba(16, 185, 129, 0.08); border-radius: 10px; }
+        .scroll-area::-webkit-scrollbar-thumb { background: rgba(5, 150, 105, 0.45); border-radius: 10px; }
+
+        /* Active TTS highlight halo */
+        .tts-active {
+            box-shadow: 0 0 0 5px rgba(14, 165, 233, 0.5) !important;
+            border-color: #0284c7 !important;
+            transform: scale(1.01);
+            transition: all 0.25s ease-in-out;
+        }
+
+        /* Speech bubble pointer */
+        .speech-bubble { position: relative; }
+        .speech-bubble::after {
+            content: '';
+            position: absolute;
+            bottom: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            border-width: 15px 15px 0;
+            border-style: solid;
+            border-color: white transparent transparent transparent;
+            display: block;
+            width: 0;
+            z-index: 1;
+        }
+        .speech-bubble::before {
+            content: '';
+            position: absolute;
+            bottom: -21px;
+            left: 50%;
+            transform: translateX(-50%);
+            border-width: 20px 20px 0;
+            border-style: solid;
+            border-color: #6ee7b7 transparent transparent transparent;
+            display: block;
+            width: 0;
+            z-index: 0;
+        }
+
+        /* Ambient floating sports science motifs */
+        .ambient-motif {
+            position: absolute;
+            opacity: 0.3;
+            animation: drift linear infinite;
+            pointer-events: none;
+            z-index: 0;
+            filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.06));
+        }
+        @keyframes drift {
+            from { transform: translateX(-18vw) rotate(0deg); }
+            to { transform: translateX(118vw) rotate(360deg); }
+        }
+
+        .sun-glow {
+            position: absolute;
+            top: -12%;
+            left: -10%;
+            width: 300px;
+            height: 300px;
+            background: radial-gradient(circle, rgba(52, 211, 153, 0.22) 0%, rgba(255, 255, 255, 0) 70%);
+            border-radius: 50%;
+            animation: pulse-sun 6s infinite alternate;
+            pointer-events: none;
+            z-index: 0;
+        }
+        @keyframes pulse-sun {
+            0% { transform: scale(1); }
+            100% { transform: scale(1.18); }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- =====================================================================
+         AMBIENT SPORTS SCIENCE SANCTUARY BACKGROUND
+         ===================================================================== -->
+    <div class="absolute inset-0 pointer-events-none overflow-hidden sanctuary-grid" aria-hidden="true">
+        <div class="sun-glow"></div>
+        <div class="ambient-motif" style="top: 12%; animation-duration: 52s; font-size: 3.1rem;">⚽</div>
+        <div class="ambient-motif" style="top: 34%; animation-duration: 66s; animation-delay: -22s; font-size: 2.8rem;">🏃</div>
+        <div class="ambient-motif" style="top: 56%; animation-duration: 58s; animation-delay: -11s; font-size: 3.4rem;">🌿</div>
+        <div class="ambient-motif" style="top: 76%; animation-duration: 72s; animation-delay: -34s; font-size: 3rem;">🏅</div>
+        <div class="absolute bottom-0 w-full h-1/2 bg-gradient-to-t from-emerald-100/75 to-transparent opacity-80"></div>
+    </div>
+
+    <!-- =====================================================================
+         10/10 ENDEMIC & NATIVE AOTEAROA NEW ZEALAND WILDLIFE SVG TEMPLATES
+         Flagship Lead: Refined Kākāpō (Hub, Level 1 & Grand Finale)
+         ===================================================================== -->
+    <!-- 1. Refined Flagship Kākāpō (Night Parrot) - Hub, Level 1 & Finale -->
+    <template id="svg-kakapo">
+        <svg viewBox="0 0 100 100" class="w-24 h-24 sm:w-36 sm:h-36 drop-shadow-xl" role="img" aria-label="Kākāpō the night parrot">
+            <!-- Sturdy moss-green tail feathers -->
+            <path d="M22,64 C10,72 8,85 17,91 C25,86 30,80 34,74 Z" fill="#365314"/>
+            <!-- Plump mossy body -->
+            <ellipse cx="52" cy="59" rx="32" ry="31" fill="#4D7C0F"/>
+            <!-- Mottled olive wing plumage -->
+            <path d="M26,56 C30,42 50,42 54,60 C54,74 36,80 26,68 Z" fill="#3F6212"/>
+            <path d="M32,54 Q39,50 45,55 M31,62 Q39,59 46,64 M34,69 Q41,67 47,71" stroke="#A3E635" stroke-width="1.8" fill="none" stroke-linecap="round" opacity="0.7"/>
+            <!-- Warm yellowish-lime chest feathers -->
+            <ellipse cx="64" cy="64" rx="14" ry="18" fill="#84CC16" opacity="0.65"/>
+            <!-- Rounded owl-like Kākāpō head -->
+            <circle cx="54" cy="34" r="22" fill="#65A30D"/>
+            <!-- Signature pale-lime facial disc -->
+            <ellipse cx="54" cy="37" rx="17" ry="14" fill="#D9F99D" opacity="0.72"/>
+            <!-- Whiskery rictal bristles around beak -->
+            <path d="M44,44 L38,46 M45,47 L39,50 M64,44 L70,46 M63,47 L69,50" stroke="#365314" stroke-width="1.3" stroke-linecap="round" opacity="0.75"/>
+            <!-- Pale ivory-grey curved parrot beak -->
+            <path d="M47,39 Q54,36 61,39 L54,53 Z" fill="#E7E5E4"/>
+            <path d="M48,39 Q54,37 60,39 Q54,43 48,39 Z" fill="#D6D3D1"/>
+            <!-- Alert dark eyes with bright catchlights -->
+            <circle cx="44" cy="33" r="3.4" fill="#111827"/>
+            <circle cx="64" cy="33" r="3.4" fill="#111827"/>
+            <circle cx="45" cy="31.8" r="1.1" fill="#FFFFFF"/>
+            <circle cx="65" cy="31.8" r="1.1" fill="#FFFFFF"/>
+            <!-- Sturdy slate-grey feet -->
+            <path d="M43,87 L40,95 M47,88 L47,95 M59,88 L59,95 M63,87 L66,95" stroke="#57534E" stroke-width="3" stroke-linecap="round"/>
+        </svg>
+    </template>
+
+    <!-- 2. Kekeno (NZ Fur Seal) -->
+    <template id="svg-kekeno">
+        <svg viewBox="0 0 100 100" class="w-24 h-24 sm:w-36 sm:h-36 drop-shadow-xl" role="img" aria-label="Kekeno the New Zealand fur seal">
+            <path d="M10,84 C30,94 70,94 80,69 C90,40 75,20 60,25 C50,28 45,45 35,55 C20,70 10,70 10,84 Z" fill="#4A4441"/>
+            <path d="M40,70 C50,85 70,80 60,65 Z" fill="#2F2B29"/>
+            <circle cx="66" cy="35" r="3.2" fill="#000"/>
+            <circle cx="67" cy="34" r="1" fill="#FFF"/>
+            <circle cx="80" cy="32" r="3.8" fill="#1A1A1A"/>
+            <path d="M82,35 L95,39 M82,38 L93,45" stroke="#111" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+    </template>
+
+    <!-- 3. Kiwi -->
+    <template id="svg-kiwi">
+        <svg viewBox="0 0 100 100" class="w-24 h-24 sm:w-36 sm:h-36 drop-shadow-xl" role="img" aria-label="Kiwi bird">
+            <path d="M42,75 L42,90 M36,90 L48,90 M60,75 L60,90 M54,90 L66,90" stroke="#D97736" stroke-width="4" stroke-linecap="round"/>
+            <ellipse cx="52" cy="56" rx="34" ry="25" fill="#634535"/>
+            <circle cx="27" cy="45" r="15" fill="#634535"/>
+            <path d="M14,49 Q6,64 3,80" stroke="#E8C39E" stroke-width="4" fill="none" stroke-linecap="round"/>
+            <circle cx="22" cy="42" r="2.8" fill="#000"/>
+            <circle cx="23" cy="41" r="0.9" fill="#FFF"/>
+        </svg>
+    </template>
+
+    <!-- 4. Kererū (NZ Wood Pigeon) -->
+    <template id="svg-kereru">
+        <svg viewBox="0 0 100 100" class="w-24 h-24 sm:w-36 sm:h-36 drop-shadow-xl" role="img" aria-label="Kererū the New Zealand wood pigeon">
+            <path d="M22,68 L6,86 L24,84 L36,72 Z" fill="#1E3A5F"/>
+            <ellipse cx="50" cy="58" rx="30" ry="26" fill="#0F766E"/>
+            <path d="M36,46 C48,48 64,54 68,74 C56,84 36,82 28,68 C28,58 31,50 36,46 Z" fill="#FFFFFF"/>
+            <path d="M38,44 C52,40 70,48 72,64 C60,64 46,56 38,44 Z" fill="#6D28D9" opacity="0.85"/>
+            <circle cx="68" cy="32" r="15" fill="#047857"/>
+            <path d="M81,29 L95,33 L80,38 Z" fill="#DC2626"/>
+            <path d="M81,29 L88,31 L81,34 Z" fill="#F59E0B"/>
+            <circle cx="71" cy="29" r="3.6" fill="#DC2626"/>
+            <circle cx="71" cy="29" r="2" fill="#111"/>
+            <circle cx="72" cy="28" r="0.8" fill="#FFF"/>
+            <path d="M44,82 L42,93 M56,82 L58,93" stroke="#DC2626" stroke-width="3.5" stroke-linecap="round"/>
+        </svg>
+    </template>
+
+    <!-- 5. Kea (Alpine Parrot) -->
+    <template id="svg-kea">
+        <svg viewBox="0 0 100 100" class="w-24 h-24 sm:w-36 sm:h-36 drop-shadow-xl" role="img" aria-label="Kea the alpine parrot">
+            <path d="M40,80 L40,91 M55,80 L55,91" stroke="#333" stroke-width="4" stroke-linecap="round"/>
+            <path d="M20,60 L6,85 L26,75 Z" fill="#4D5E3C"/>
+            <ellipse cx="45" cy="56" rx="25" ry="29" fill="#5E6B45"/>
+            <path d="M40,55 C55,55 60,70 45,75 Z" fill="#EA580C"/>
+            <circle cx="60" cy="35" r="18" fill="#5E6B45"/>
+            <path d="M75,30 C90,30 90,50 80,55 C85,45 80,40 75,40 Z" fill="#3F3F46"/>
+            <circle cx="65" cy="32" r="2.8" fill="#000"/>
+            <circle cx="66" cy="31" r="0.9" fill="#FFF"/>
+        </svg>
+    </template>
+
+    <!-- 6. Whio (Blue Duck) -->
+    <template id="svg-whio">
+        <svg viewBox="0 0 100 100" class="w-24 h-24 sm:w-36 sm:h-36 drop-shadow-xl" role="img" aria-label="Whio the blue duck">
+            <ellipse cx="48" cy="61" rx="34" ry="24" fill="#475569"/>
+            <circle cx="74" cy="40" r="15" fill="#475569"/>
+            <path d="M68,55 Q78,80 40,84 Z" fill="#9A3412" opacity="0.85"/>
+            <path d="M85,36 Q98,40 88,45 Z" fill="#FDE68A"/>
+            <circle cx="77" cy="36" r="3" fill="#FACC15"/>
+            <circle cx="77" cy="36" r="1.6" fill="#000"/>
+        </svg>
+    </template>
+
+    <!-- 7. Tūī -->
+    <template id="svg-tui">
+        <svg viewBox="0 0 100 100" class="w-24 h-24 sm:w-36 sm:h-36 drop-shadow-xl" role="img" aria-label="Tūī bird">
+            <path d="M28,80 Q50,90 66,70 Q76,40 60,30 Q40,30 28,52 Z" fill="#0F172A"/>
+            <path d="M32,56 Q48,46 62,64 Q46,72 32,56 Z" fill="#0F766E" opacity="0.65"/>
+            <circle cx="57" cy="57" r="6.5" fill="#FFFFFF"/>
+            <circle cx="63" cy="60" r="4.5" fill="#FFFFFF"/>
+            <circle cx="65" cy="36" r="2.6" fill="#000"/>
+            <circle cx="66" cy="35" r="0.9" fill="#FFF"/>
+            <path d="M68,32 Q87,35 69,41 Z" fill="#1E293B"/>
+        </svg>
+    </template>
+
+    <!-- 8. Ruru (Morepork Owl) -->
+    <template id="svg-ruru">
+        <svg viewBox="0 0 100 100" class="w-24 h-24 sm:w-36 sm:h-36 drop-shadow-xl" role="img" aria-label="Ruru the morepork owl">
+            <ellipse cx="50" cy="66" rx="30" ry="25" fill="#5C4033"/>
+            <circle cx="50" cy="36" r="22" fill="#4A3020"/>
+            <circle cx="40" cy="36" r="8.5" fill="#FACC15"/>
+            <circle cx="60" cy="36" r="8.5" fill="#FACC15"/>
+            <circle cx="40" cy="36" r="3.5" fill="#111"/>
+            <circle cx="60" cy="36" r="3.5" fill="#111"/>
+            <circle cx="41" cy="35" r="1.2" fill="#FFF"/>
+            <circle cx="61" cy="35" r="1.2" fill="#FFF"/>
+            <path d="M45,45 L55,45 L50,55 Z" fill="#1F2937"/>
+        </svg>
+    </template>
+
+    <!-- 9. Takahē -->
+    <template id="svg-takahe">
+        <svg viewBox="0 0 100 100" class="w-24 h-24 sm:w-36 sm:h-36 drop-shadow-xl" role="img" aria-label="Takahē bird">
+            <ellipse cx="45" cy="60" rx="34" ry="29" fill="#1D4ED8"/>
+            <path d="M26,46 C44,38 66,44 72,62 C56,64 34,62 26,46 Z" fill="#0D9488"/>
+            <ellipse cx="70" cy="40" rx="15" ry="18" fill="#1E3A8A"/>
+            <path d="M80,29 Q97,44 80,55 Z" fill="#DC2626"/>
+            <circle cx="75" cy="35" r="2.8" fill="#000"/>
+            <circle cx="76" cy="34" r="0.9" fill="#FFF"/>
+            <path d="M35,80 L35,94 M55,80 L55,94" stroke="#DC2626" stroke-width="4" stroke-linecap="round"/>
+        </svg>
+    </template>
+
+    <!-- 10. Pīwakawaka (Fantail) - Level 10 Host -->
+    <template id="svg-piwakawaka">
+        <svg viewBox="0 0 100 100" class="w-24 h-24 sm:w-36 sm:h-36 drop-shadow-xl" role="img" aria-label="Pīwakawaka the fantail bird">
+            <path d="M44,56 C18,38 8,58 14,79 C29,69 44,74 54,64 Z" fill="#9E7B56"/>
+            <path d="M14,79 C24,84 44,83 54,73" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/>
+            <path d="M18,69 C28,72 41,72 51,66" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+            <path d="M40,56 C40,40 50,30 65,30 C76,30 81,40 76,55 C71,70 50,75 40,56 Z" fill="#8B5A2B"/>
+            <path d="M58,32 C70,32 76,42 71,52 L54,48 Z" fill="#3D2B1F"/>
+            <path d="M62,36 Q68,35 71,38" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+            <ellipse cx="56" cy="54" rx="14" ry="10" fill="#F2D7B6"/>
+            <path d="M76,44 L87,42 L78,49 Z" fill="#262626"/>
+            <circle cx="67" cy="40" r="3.2" fill="#111"/>
+            <circle cx="68" cy="39" r="1.1" fill="#FFF"/>
+            <path d="M51,70 L46,85 M57,70 L58,85" stroke="#262626" stroke-width="2.4" stroke-linecap="round"/>
+        </svg>
+    </template>
+
+    <!-- =====================================================================
+         320px-HARDENED 5-CONTROL TOP-RIGHT BAR (<= 172px at 320px width)
+         ===================================================================== -->
+    <div class="absolute top-2 sm:top-4 right-2 sm:right-4 z-[60] flex gap-1 sm:gap-2.5 pointer-events-auto items-center max-w-[172px] min-[375px]:max-w-none justify-end">
+        <button id="btn-educator" type="button" class="game-btn bg-amber-500 hover:bg-amber-400 text-white rounded-full w-[30px] h-[30px] min-[375px]:w-9 min-[375px]:h-9 sm:w-12 sm:h-12 flex items-center justify-center text-sm min-[375px]:text-lg sm:text-2xl border-2 sm:border-4 border-white shadow-md shrink-0" title="Educator Notes, Sweller CLT & Voice Settings" aria-label="Educator Notes and Voice Settings">🎓</button>
+        <button id="btn-sfx" type="button" class="game-btn bg-emerald-600 hover:bg-emerald-500 text-white rounded-full w-[30px] h-[30px] min-[375px]:w-9 min-[375px]:h-9 sm:w-12 sm:h-12 flex items-center justify-center text-sm min-[375px]:text-lg sm:text-2xl border-2 sm:border-4 border-white shadow-md shrink-0" title="Sound Effects: ON" aria-label="Toggle Sound Effects">🔔</button>
+        <button id="btn-music" type="button" class="game-btn bg-slate-400 hover:bg-slate-500 text-white rounded-full w-[30px] h-[30px] min-[375px]:w-9 min-[375px]:h-9 sm:w-12 sm:h-12 flex items-center justify-center text-sm min-[375px]:text-lg sm:text-2xl border-2 sm:border-4 border-white shadow-md shrink-0" title="Background Music: OFF" aria-label="Toggle Background Music">🎵</button>
+        <button id="btn-speed" type="button" data-silent-click="true" class="game-btn bg-teal-600 hover:bg-teal-500 text-white rounded-full h-[30px] min-w-[34px] min-[375px]:h-9 min-[375px]:min-w-[40px] px-1.5 sm:px-3.5 sm:h-12 flex items-center justify-center gap-1 text-sm min-[375px]:text-lg sm:text-xl font-extrabold border-2 sm:border-4 border-white shadow-md shrink-0" title="Voice Speed: Natural Normal 0.96× (Tap to change)" aria-label="Change Voice Speed">
+            <span id="speed-icon">🎙️</span>
+            <span id="speed-label" class="hidden sm:inline text-xs sm:text-sm tracking-tight">Normal</span>
+        </button>
+        <button id="btn-speech" type="button" data-silent-click="true" class="game-btn bg-sky-500 hover:bg-sky-400 text-white rounded-full w-[30px] h-[30px] min-[375px]:w-9 min-[375px]:h-9 sm:w-12 sm:h-12 flex items-center justify-center text-sm min-[375px]:text-lg sm:text-2xl border-2 sm:border-4 border-white shadow-md shrink-0" title="Read Aloud (Tap to play or stop)" aria-label="Read Aloud">🔊</button>
+    </div>
+
+    <!-- =====================================================================
+         MAIN HUB SCREEN
+         ===================================================================== -->
+    <div id="screen-hub" class="screen-container slide-in-right absolute inset-0 flex flex-col items-center pt-14 sm:pt-20 pb-3 z-20 pointer-events-none">
+        <!-- Hub Header Banner with Flagship Kākāpō -->
+        <div id="hub-banner" class="bg-white/95 p-4 sm:p-6 rounded-3xl shadow-xl border-4 border-emerald-300 mb-3 sm:mb-5 text-center max-w-3xl mx-3 sm:mx-4 z-10 shrink-0 relative overflow-hidden pointer-events-auto w-[calc(100%-1.5rem)] transition-all duration-300">
+            <div class="absolute top-0 left-0 w-full h-2 bg-gradient-to-r from-emerald-600 via-teal-500 to-sky-500"></div>
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-2 sm:gap-4 mt-1">
+                <div id="hub-mascot" class="animate-float shrink-0 w-16 h-16 sm:w-24 sm:h-24 flex items-center justify-center"></div>
+                <div class="text-center sm:text-left">
+                    <div class="inline-flex items-center gap-1.5 bg-emerald-50 border border-emerald-200 text-emerald-800 text-[11px] sm:text-xs font-extrabold uppercase tracking-wider px-3 py-1 rounded-full mb-1.5">
+                        <span>🏅</span> Core 50 • Ages 10–12 (NZC Levels 3–4)
+                    </div>
+                    <!-- Macron-safe pt-1.5 pb-0.5 padding on gradient h1 -->
+                    <h1 class="text-xl sm:text-4xl text-transparent bg-clip-text bg-gradient-to-r from-emerald-800 via-teal-700 to-sky-800 pt-1.5 pb-0.5 serif-heading">Kākāpō's Advanced Global Sports Science Journey</h1>
+                </div>
+            </div>
+            <p class="text-emerald-950 text-sm sm:text-lg font-bold mt-2" id="hub-instruction">Kia ora, Junior Sports Scientist! Join Kākāpō across Aotearoa to investigate human physiology, biomechanics, recovery science, and inclusive sport.</p>
+            <div class="mt-2.5 flex flex-wrap items-center justify-center gap-2">
+                <span id="hub-mastery-pill" class="inline-flex items-center gap-1.5 bg-amber-50 border-2 border-amber-200 text-amber-900 text-xs sm:text-sm font-extrabold px-3 py-1 rounded-full">⭐ 0 / 50 Concepts Mastered</span>
+            </div>
+        </div>
+
+        <!-- Scrollable Level Map + Clean Footer QA Tools -->
+        <div class="w-full max-w-5xl px-3 sm:px-4 h-full scroll-area flex-1 min-h-0 pointer-events-auto pb-28 sm:pb-16">
+            <div id="map-nodes" class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 sm:gap-5 relative z-10 w-full"></div>
+
+            <!-- Educator & QA Testing Bar -->
+            <div class="mt-6 bg-white/90 border-2 border-emerald-200 rounded-3xl p-4 flex flex-col sm:flex-row items-center justify-between gap-3 shadow-md">
+                <div class="text-xs sm:text-sm font-bold text-slate-600 text-center sm:text-left">
+                    <span class="text-emerald-800 font-extrabold">Kaiako &amp; QA Controls:</span> Unlock all 10 Core levels for review or reset progress cleanly.
+                </div>
+                <div class="flex flex-wrap items-center justify-center gap-2">
+                    <button id="btn-qa-unlock" type="button" class="game-btn bg-indigo-600 hover:bg-indigo-500 text-white text-xs sm:text-sm font-extrabold px-4 py-2 rounded-full border-2 border-white shadow">🔓 QA: Unlock All (OFF)</button>
+                    <button id="btn-reset-progress" type="button" class="game-btn bg-rose-500 hover:bg-rose-400 text-white text-xs sm:text-sm font-extrabold px-4 py-2 rounded-full border-2 border-white shadow">🔄 Reset Progress</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- =====================================================================
+         LEVEL PLAY SCREEN (320px-SAFE LEFT HEADER + 45svh SCROLL CUSHION)
+         ===================================================================== -->
+    <div id="screen-level" class="screen-container slide-out-right absolute inset-0 flex flex-col z-10 pt-20 sm:pt-20 pointer-events-none">
+
+        <!-- Top-Left Navigation & Mastery Stars (max-w-[40%] <= 128px at 320px for verified non-collision with right bar) -->
+        <div class="absolute top-2 sm:top-4 left-2 sm:left-4 z-50 flex flex-col sm:flex-row items-start sm:items-center gap-1 sm:gap-3 pointer-events-auto max-w-[40%] sm:max-w-[46%]">
+            <button id="btn-back" type="button" class="game-btn bg-rose-500 hover:bg-rose-400 text-white rounded-full px-2.5 py-1 sm:px-6 sm:py-2.5 font-extrabold text-xs sm:text-xl border-2 sm:border-4 border-white whitespace-nowrap shadow-md">⬅️ Map</button>
+            <div id="level-progress" class="bg-white/95 rounded-full px-1.5 sm:px-4 py-1 sm:py-2 flex items-center gap-0.5 sm:gap-1.5 shadow-md border-2 border-emerald-300 flex-nowrap" aria-label="Level mastery stars"></div>
+        </div>
+
+        <!-- Scrollable Play Area -->
+        <div class="relative flex-1 min-h-0 h-full flex flex-col items-center justify-start px-3 pt-2 sm:px-8 sm:pt-4 scroll-area z-10 w-full pointer-events-auto" id="level-playarea">
+            <div class="flex flex-col items-center justify-center w-full relative shrink-0 max-w-4xl mx-auto">
+
+                <!-- Concept Visibility & Question Step Badge -->
+                <div class="flex flex-wrap items-center justify-center gap-2 mb-2.5 max-w-full">
+                    <span id="question-step-pill" class="bg-teal-700 text-white text-[11px] sm:text-xs font-extrabold px-2.5 py-1 rounded-full shadow-sm">Q 1/5</span>
+                    <div id="concept-badge" class="bg-emerald-100/95 border-2 border-emerald-300 text-emerald-900 text-xs sm:text-sm font-extrabold px-3.5 py-1 rounded-full shadow-sm text-center"></div>
+                </div>
+
+                <!-- Speech Bubble Scenario Prompt (Single-bound toggleSpeak listener) -->
+                <div id="instruction-box" data-silent-click="true" role="button" tabindex="0" class="speech-bubble bg-white p-4 sm:p-7 rounded-3xl shadow-xl border-4 sm:border-[6px] border-emerald-200 text-center w-full mb-5 sm:mb-7 transition-all duration-300 z-20 cursor-pointer" title="Tap to listen or stop">
+                    <p id="level-instruction" class="text-base sm:text-2xl text-slate-800 leading-snug serif-heading"></p>
+                    <p class="text-[11px] sm:text-xs font-bold text-sky-700 mt-1.5">🔊 Tap field scenario to listen or pause</p>
+                </div>
+
+                <!-- Native Wildlife Host + Visual Emoji Circle -->
+                <div class="flex items-center justify-center gap-4 sm:gap-8 mb-4 sm:mb-6 z-10">
+                    <div id="level-character" class="transform origin-bottom filter drop-shadow-xl"></div>
+                    <div id="level-visual" class="bg-white/95 p-3 sm:p-6 rounded-full shadow-lg border-4 border-emerald-100 flex items-center justify-center w-20 h-20 sm:w-28 sm:h-28 text-5xl sm:text-7xl animate-pulse-glow" aria-hidden="true"></div>
+                </div>
+            </div>
+
+            <!-- Interactive Mobile Scroll Cue -->
+            <button id="btn-scroll-cue" type="button" class="bg-emerald-100/95 hover:bg-emerald-200 text-emerald-900 text-xs sm:text-sm font-extrabold uppercase tracking-wider px-4 py-1.5 rounded-full border border-emerald-300 mb-3 flex items-center gap-1.5 shrink-0 shadow-sm cursor-pointer">
+                <span>↕️</span> Swipe or tap to compare all 3 choices
+            </button>
+
+            <!-- Inline Diagnostic Field Clue Banner (shown on wrong tap) -->
+            <div id="feedback-hint-banner" role="status" aria-live="polite" class="hidden w-full max-w-3xl mb-3 bg-amber-50 border-4 border-amber-300 text-amber-950 rounded-3xl px-4 py-3 sm:px-6 sm:py-4 text-center shadow-md shrink-0">
+                <div class="text-[11px] sm:text-xs font-extrabold uppercase tracking-wider text-amber-700 mb-1">🔎 Field Clue</div>
+                <p id="feedback-hint-text" class="text-sm sm:text-lg font-bold leading-snug"></p>
+            </div>
+
+            <!-- 3 Shuffled Tactile Pastel Answer Cards -->
+            <div id="level-options" class="flex flex-col w-full max-w-3xl gap-3 sm:gap-4 shrink-0 px-0.5 sm:px-2"></div>
+
+            <!-- Inline Germane Schema Takeaway + Big Tactile "Next!" Button -->
+            <div id="celebration-panel" role="status" aria-live="polite" class="hidden w-full max-w-3xl mt-4 bg-emerald-50 border-4 border-emerald-400 rounded-3xl p-4 sm:p-6 text-center shadow-xl shrink-0">
+                <div class="text-3xl sm:text-4xl mb-1" aria-hidden="true">🎉⭐🏅</div>
+                <div class="text-[11px] sm:text-xs font-extrabold uppercase tracking-wider text-emerald-700 mb-1">💡 Schema Takeaway</div>
+                <p id="celebration-msg" class="text-sm sm:text-xl font-extrabold text-emerald-950 mb-4 leading-snug"></p>
+                <button id="btn-next-question" type="button" class="game-btn animate-next-pulse bg-emerald-600 hover:bg-emerald-500 text-white font-extrabold text-lg sm:text-2xl py-3.5 sm:py-4 px-8 rounded-full border-4 border-white w-full sm:w-auto sm:min-w-[280px] shadow-xl">
+                    Next Field Inquiry! ➡️
+                </button>
+            </div>
+
+            <!-- Mandatory h-[45svh] Smartphone Bottom Scroll Cushion -->
+            <div class="w-full h-[45svh] shrink-0 pointer-events-none" aria-hidden="true"></div>
+        </div>
+    </div>
+
+    <!-- =====================================================================
+         LEVEL COMPLETE SUCCESS MODAL (Landscape-scroll hardened + ARIA dialog)
+         ===================================================================== -->
+    <div id="modal-success" role="dialog" aria-modal="true" aria-labelledby="success-title" class="fixed inset-0 bg-slate-900/60 flex items-center justify-center z-[70] hidden backdrop-blur-md pointer-events-auto p-4">
+        <div class="bg-white p-6 sm:p-10 rounded-3xl shadow-2xl border-8 border-emerald-400 text-center max-w-md w-full max-h-[90vh] scroll-area transform transition-transform scale-95" id="success-box">
+            <div class="text-7xl mb-4 animate-bounce" aria-hidden="true">🏅</div>
+            <h2 class="text-2xl sm:text-3xl text-emerald-700 mb-3 serif-heading" id="success-title">Ka pai! Level Mastered!</h2>
+            <p class="text-base sm:text-xl font-bold text-slate-700 mb-6" id="success-msg">You unlocked the next Sports Science expedition!</p>
+            <button id="btn-next-level" type="button" class="game-btn bg-emerald-600 hover:bg-emerald-500 text-white font-extrabold text-lg sm:text-2xl py-4 px-8 rounded-full border-4 border-white w-full shadow-lg">Back to Expedition Map 🗺️</button>
+        </div>
+    </div>
+
+    <!-- =====================================================================
+         GRAND FINALE MODAL (Features Flagship Kākāpō + Landscape scroll safety)
+         ===================================================================== -->
+    <div id="modal-finale" role="dialog" aria-modal="true" aria-labelledby="finale-title" class="fixed inset-0 bg-slate-900/75 flex items-center justify-center z-[70] hidden backdrop-blur-md pointer-events-auto p-4">
+        <div class="bg-white p-6 sm:p-10 rounded-3xl shadow-2xl border-8 border-emerald-500 text-center max-w-lg w-full max-h-[90vh] scroll-area transform transition-transform scale-95 relative overflow-x-hidden" id="finale-box">
+            <div class="absolute inset-0 sanctuary-grid opacity-30 pointer-events-none" aria-hidden="true"></div>
+            <div id="finale-mascot" class="mx-auto mb-2 flex justify-center animate-bounce relative z-10"></div>
+            <div class="text-5xl mb-3 relative z-10" aria-hidden="true">🏅🌟👑</div>
+            <!-- Macron-safe pt-1.5 pb-0.5 on gradient h2 -->
+            <h2 id="finale-title" class="text-3xl sm:text-5xl text-transparent bg-clip-text bg-gradient-to-r from-emerald-700 to-sky-700 pt-1.5 pb-0.5 mb-3 relative z-10 serif-heading">Tino Pai Rawa Atu!</h2>
+            <p class="text-base sm:text-xl font-bold text-slate-700 mb-6 relative z-10">You mastered all 50 Global Sports Science concepts with Kākāpō! You are a skilled, inclusive Junior Sports Scientist ready to lead active, healthy communities across Aotearoa.</p>
+            <button id="btn-finale-map" type="button" class="game-btn bg-emerald-600 hover:bg-emerald-500 text-white font-extrabold text-lg sm:text-2xl py-4 px-8 rounded-full border-4 border-white w-full shadow-xl relative z-10">Celebrate on the Map! 🎉</button>
+        </div>
+    </div>
+
+    <!-- =====================================================================
+         EDUCATOR NOTES, SWELLER CLT CITATIONS & VOICE SELECTOR MODAL
+         ===================================================================== -->
+    <div id="modal-educator" role="dialog" aria-modal="true" aria-labelledby="educator-title" class="fixed inset-0 bg-slate-900/65 flex items-center justify-center z-[80] hidden backdrop-blur-md pointer-events-auto p-3 sm:p-6">
+        <div class="bg-white p-5 sm:p-8 rounded-3xl shadow-2xl border-4 sm:border-8 border-emerald-500 max-w-3xl w-full transform transition-transform scale-95 h-auto max-h-[90vh] scroll-area" id="educator-box">
+            <h2 id="educator-title" class="text-2xl sm:text-3xl text-emerald-800 mb-4 text-center serif-heading">Educator Notes: Sweller CLT &amp; Global Sports Science (Ages 10–12)</h2>
+
+            <!-- Respectful Single-Voice Audio Selector & Test Tool -->
+            <div class="bg-sky-50 border-2 border-sky-200 rounded-2xl p-4 mb-5">
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                    <h3 class="text-lg sm:text-xl text-sky-900 serif-heading">🔊 Respectful Single-Voice Audio Selector</h3>
+                    <span id="active-voice-badge" class="inline-flex items-center gap-1 bg-white border border-sky-300 text-sky-900 text-xs font-extrabold px-2.5 py-1 rounded-full">🎙️ Auto-Detecting Voice…</span>
+                </div>
+                <p class="text-xs sm:text-sm font-semibold text-slate-700 mb-3">
+                    Automatically ranks warm female English voices (NZ → AU → GB → US) at a fluent Ages 10–12 cadence (0.96× Normal / 0.84× Steady / 1.08× Brisk). Authentic macronised Te Reo Māori appears on screen while spoken kupu translate seamlessly into natural English—keeping <strong>Kākāpō</strong> pronounced cleanly via accent-aware vowel tuning.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-2.5 items-stretch sm:items-center">
+                    <select id="voice-selector" aria-label="Select read-aloud voice" class="flex-1 rounded-xl border-2 border-sky-300 bg-white px-3 py-2.5 text-sm font-bold text-slate-800 focus:outline-none focus:border-sky-500"></select>
+                    <button id="btn-test-voice" type="button" data-silent-click="true" class="game-btn bg-sky-600 hover:bg-sky-500 text-white font-extrabold text-sm px-4 py-2.5 rounded-xl border-2 border-white shrink-0">🔊 Test Read-Aloud</button>
+                </div>
+            </div>
+
+            <!-- Academic Grounding & Peer-Reviewed Sweller CLT Citations -->
+            <div class="text-slate-800 space-y-4 mb-5 text-sm sm:text-base font-medium leading-relaxed">
+                <p>
+                    This Kākāpō Journey delivers <strong>50 Crucial Global Sports Science &amp; Physical Literacy Concepts</strong> calibrated for <strong>Ages 10–12 (NZ Curriculum Levels 3–4 / Years 6–8)</strong> across four progressive tiers: <em>The Seed</em>, <em>The Sprout</em>, <em>The Stem</em>, and <em>The Bloom</em>.
+                </p>
+
+                <div class="bg-emerald-50 border-2 border-emerald-200 rounded-2xl p-4 space-y-2.5">
+                    <h3 class="text-base sm:text-lg text-emerald-900 serif-heading">Cognitive Load Theory (CLT) Instructional Architecture</h3>
+                    <ul class="list-disc pl-5 space-y-1.5 text-xs sm:text-sm">
+                        <li><strong>Managing Intrinsic Load (Element Interactivity):</strong> Every prompt is a crisp 18–32 word real-world Aotearoa field scenario progressing systematically from foundational physiological mechanisms (<em>Seed</em>) → paired cause-and-effect forces &amp; motor skills (<em>Sprout</em>) → multi-variable systems &amp; trade-offs (<em>Stem</em>) → applied 24-hour health &amp; inclusive leadership (<em>Bloom</em>).</li>
+                        <li><strong>Optimising Germane Load (Schema Construction):</strong> Plausible real-world misconceptions replace childish distractors; wrong choices trigger a diagnostic <em>Field Clue</em> targeting the underlying mechanism, while correct answers deliver a concise <em>Schema Takeaway</em> linking evidence to long-term memory.</li>
+                        <li><strong>Controlling Extraneous Load:</strong> Paired visual/audio modality, low-glare Pounamu contrast, zero-clutter layout, learner-paced advancement, and uninterrupted single-voice speech keep working memory focused squarely on scientific reasoning.</li>
+                    </ul>
+                </div>
+
+                <div class="bg-amber-50/70 border-2 border-amber-200 rounded-2xl p-4 space-y-2">
+                    <h3 class="text-base sm:text-lg text-amber-950 serif-heading">Peer-Reviewed Academic References (John Sweller, UNSW)</h3>
+                    <ol class="list-decimal pl-5 space-y-1.5 text-xs sm:text-sm text-slate-700">
+                        <li>Sweller, J., van Merriënboer, J. J. G., &amp; Paas, F. (2019). Cognitive Architecture and Instructional Design: 20 Years Later. <em>Educational Psychology Review</em>, 31(2), 261–292. <span class="text-emerald-800 break-all">https://doi.org/10.1007/s10648-019-09465-5</span></li>
+                        <li>Sweller, J., van Merriënboer, J. J. G., &amp; Paas, F. (1998). Cognitive Architecture and Instructional Design. <em>Educational Psychology Review</em>, 10(3), 251–296. <span class="text-emerald-800 break-all">https://doi.org/10.1023/A:1022193728205</span></li>
+                        <li>Sweller, J. (1988). Cognitive Load During Problem Solving: Effects on Learning. <em>Cognitive Science</em>, 12(2), 257–285. <span class="text-emerald-800 break-all">https://doi.org/10.1207/s15516709cog1202_4</span></li>
+                    </ol>
+                    <p class="text-xs text-slate-600 pt-1">
+                        Aligned with <em>Te Mātaiaho</em> (NZ Curriculum Health &amp; PE / Science Levels 3–4), <em>Hauora</em>, <em>Manaakitanga</em>, <em>Sport NZ Balance is Better</em>, <em>UNESCO Quality Physical Education</em>, and <em>WHO 24-Hour Movement Guidelines</em>.
+                    </p>
+                </div>
+
+                <!-- Verified Domain Coverage Matrix (Exact Totals: 11+12+8+8+4+7 = 50) -->
+                <div class="bg-slate-50 border-2 border-slate-200 rounded-2xl p-4">
+                    <h3 class="text-base sm:text-lg text-slate-900 mb-2 serif-heading">Verified Domain Coverage Matrix (50 Core Concepts, 0 Overlap)</h3>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs font-bold text-slate-700">
+                        <div class="bg-white p-2.5 rounded-xl border border-slate-200">Exercise Physiology &amp; Energy (#3–6, #17–18, #25, #31–34): <span class="text-emerald-700">11</span></div>
+                        <div class="bg-white p-2.5 rounded-xl border border-slate-200">Physical Literacy &amp; Motor Skills (#1–2, #11–16, #19–20, #40–41): <span class="text-emerald-700">12</span></div>
+                        <div class="bg-white p-2.5 rounded-xl border border-slate-200">Biomechanics &amp; Movement Physics (#21–24, #36–39): <span class="text-emerald-700">8</span></div>
+                        <div class="bg-white p-2.5 rounded-xl border border-slate-200">Nutrition, Hydration, Recovery &amp; Safety (#7–10, #26–28, #35): <span class="text-emerald-700">8</span></div>
+                        <div class="bg-white p-2.5 rounded-xl border border-slate-200">Sport Psychology, Focus &amp; Resilience (#42–44, #48): <span class="text-emerald-700">4</span></div>
+                        <div class="bg-white p-2.5 rounded-xl border border-slate-200">Fair Play, Adaptive Inclusion &amp; 24-Hr Agency (#29–30, #45–47, #49–50): <span class="text-emerald-700">7</span></div>
+                    </div>
+                </div>
+            </div>
+
+            <button id="btn-close-educator" type="button" class="game-btn bg-emerald-600 hover:bg-emerald-500 text-white font-extrabold text-xl py-3.5 px-8 rounded-full border-4 border-white w-full text-center shadow-lg">Ka pai! Close Notes</button>
+        </div>
+    </div>
+
+    <!-- =====================================================================
+         CUSTOM INLINE RESET CONFIRMATION MODAL (Zero confirm() / alert())
+         ===================================================================== -->
+    <div id="modal-reset-confirm" role="dialog" aria-modal="true" aria-labelledby="reset-confirm-title" class="fixed inset-0 bg-slate-900/65 flex items-center justify-center z-[90] hidden backdrop-blur-sm pointer-events-auto p-4">
+        <div id="reset-confirm-box" class="bg-white p-6 sm:p-8 rounded-3xl shadow-2xl border-[6px] border-rose-300 text-center max-w-sm w-full max-h-[90vh] scroll-area">
+            <div class="text-5xl mb-3" aria-hidden="true">🔄</div>
+            <h2 id="reset-confirm-title" class="text-2xl text-slate-900 mb-2 serif-heading">Reset Expedition Progress?</h2>
+            <p class="text-sm sm:text-base font-semibold text-slate-600 mb-6">This clears all mastered stars and locks levels back to Level 1 so a new learner can start fresh.</p>
+            <div class="flex gap-3">
+                <button id="btn-cancel-reset" type="button" class="game-btn flex-1 bg-slate-200 hover:bg-slate-300 text-slate-800 font-extrabold py-3 rounded-full border-2 border-white">Cancel</button>
+                <button id="btn-confirm-reset" type="button" class="game-btn flex-1 bg-rose-500 hover:bg-rose-400 text-white font-extrabold py-3 rounded-full border-2 border-white">Yes, Reset</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        /* =====================================================================
+           1. SAFE TIMER MANAGER (Zero Orphaned Timers Across Screen Switches)
+           ===================================================================== */
+        const TimerManager = {
+            activeTimers: new Set(),
+            schedule(callback, delayMs) {
+                const id = window.setTimeout(() => {
+                    this.activeTimers.delete(id);
+                    try { callback(); } catch (err) { console.error('Safe timer callback error:', err); }
+                }, delayMs);
+                this.activeTimers.add(id);
+                return id;
+            },
+            clearAll() {
+                this.activeTimers.forEach(id => window.clearTimeout(id));
+                this.activeTimers.clear();
+            }
+        };
+
+        /* =====================================================================
+           2. UNBIASED FISHER-YATES ARRAY SHUFFLE (True Uniform Randomness)
+           ===================================================================== */
+        function shuffleArray(items) {
+            const arr = items.slice();
+            for (let i = arr.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                const tmp = arr[i];
+                arr[i] = arr[j];
+                arr[j] = tmp;
+            }
+            return arr;
+        }
+
+        /* =====================================================================
+           3. GAME STATE & SAFE LOCALSTORAGE PERSISTENCE (Mastery-Driven)
+           ===================================================================== */
+        const STORAGE_KEY = 'kakapo_sports_science_v1';
+
+        const GameState = {
+            unlockedLevel: 1,
+            qaUnlockAll: false,
+            masteredConcepts: new Set(),
+            currentLevelObj: null,
+            currentScreen: 'hub',
+            currentQuestionIndex: 0,
+            questionSolved: false,
+            isAdvancing: false,
+
+            load() {
+                try {
+                    const raw = window.localStorage.getItem(STORAGE_KEY);
+                    if (!raw) return;
+                    const parsed = JSON.parse(raw);
+                    if (typeof parsed.unlockedLevel === 'number' && parsed.unlockedLevel >= 1 && parsed.unlockedLevel <= 10) {
+                        this.unlockedLevel = parsed.unlockedLevel;
+                    }
+                    if (Array.isArray(parsed.masteredConcepts)) {
+                        this.masteredConcepts = new Set(parsed.masteredConcepts.filter(n => typeof n === 'number' && n >= 1 && n <= 50));
+                    }
+                } catch (_) {
+                    // Storage may be restricted in sandboxed iFrames; fail gracefully
+                }
+            },
+
+            save() {
+                try {
+                    window.localStorage.setItem(STORAGE_KEY, JSON.stringify({
+                        unlockedLevel: this.unlockedLevel,
+                        masteredConcepts: Array.from(this.masteredConcepts)
+                    }));
+                } catch (_) {
+                    // Ignore quota or sandboxed storage errors gracefully
+                }
+            },
+
+            reset() {
+                this.unlockedLevel = 1;
+                this.qaUnlockAll = false;
+                this.masteredConcepts.clear();
+                this.save();
+            }
+        };
+
+        /* =====================================================================
+           4. DECOUPLED TONE.JS SOUND MANAGER (SFX Default ON, Music Default OFF)
+           ===================================================================== */
+        const SoundManager = {
+            isSfxEnabled: true,
+            isMusicPlaying: false,
+            initialized: false,
+            bgMusic: null,
+            bgParts: [],
+            uiSynth: null,
+            fxSynth: null,
+            errorSynth: null,
+
+            async ensureReady() {
+                if (typeof Tone === 'undefined') return false;
+                try {
+                    if (Tone.context && Tone.context.state !== 'running') {
+                        await Tone.start();
+                    }
+                    if (!this.initialized) {
+                        this.initSynths();
+                    }
+                    return true;
+                } catch (_) {
+                    return false;
+                }
+            },
+
+            initSynths() {
+                try {
+                    this.uiSynth = new Tone.Synth({
+                        oscillator: { type: 'sine' },
+                        envelope: { attack: 0.01, decay: 0.08, sustain: 0, release: 0.08 }
+                    }).toDestination();
+                    this.uiSynth.volume.value = -14;
+
+                    this.fxSynth = new Tone.PolySynth(Tone.Synth, {
+                        oscillator: { type: 'triangle' },
+                        envelope: { attack: 0.03, decay: 0.25, sustain: 0.18, release: 0.8 }
+                    }).toDestination();
+                    this.fxSynth.volume.value = -10;
+
+                    this.errorSynth = new Tone.MembraneSynth({
+                        pitchDecay: 0.05,
+                        octaves: 1.8,
+                        oscillator: { type: 'sine' },
+                        envelope: { attack: 0.01, decay: 0.22, sustain: 0, release: 0.18 }
+                    }).toDestination();
+                    this.errorSynth.volume.value = -11;
+
+                    this.bgMusic = new Tone.Synth({
+                        oscillator: { type: 'triangle' },
+                        envelope: { attack: 0.18, decay: 0.3, sustain: 0.15, release: 0.9 }
+                    }).toDestination();
+                    this.bgMusic.volume.value = -26;
+
+                    const melodies = [
+                        [{ time: '0:0:0', note: 'C4', dur: '4n' }, { time: '0:1:0', note: 'E4', dur: '4n' }, { time: '0:2:0', note: 'G4', dur: '2n' }],
+                        [{ time: '0:0:0', note: 'F4', dur: '4n' }, { time: '0:1:0', note: 'A4', dur: '4n' }, { time: '0:2:0', note: 'G4', dur: '2n' }]
+                    ];
+
+                    this.bgParts = melodies.map(mel => {
+                        const part = new Tone.Part((time, val) => {
+                            try { this.bgMusic.triggerAttackRelease(val.note, val.dur, time); } catch (_) {}
+                        }, mel);
+                        part.loop = true;
+                        part.loopEnd = '1m';
+                        return part;
+                    });
+
+                    Tone.Transport.loop = true;
+                    Tone.Transport.loopEnd = '8m';
+                    this.bgParts[0].start('0m').stop('4m');
+                    this.bgParts[1].start('4m').stop('8m');
+                    Tone.Transport.bpm.value = 94;
+                    this.initialized = true;
+                } catch (_) {
+                    this.initialized = false;
+                }
+            },
+
+            async playClick() {
+                if (!this.isSfxEnabled) return;
+                if (!(await this.ensureReady())) return;
+                try { this.uiSynth.triggerAttackRelease('A5', '32n'); } catch (_) {}
+            },
+
+            async playSuccess() {
+                if (!this.isSfxEnabled) return;
+                if (!(await this.ensureReady())) return;
+                try {
+                    const now = Tone.now();
+                    this.fxSynth.triggerAttackRelease(['C4', 'E4', 'G4', 'C5'], '8n', now);
+                } catch (_) {}
+            },
+
+            async playError() {
+                if (!this.isSfxEnabled) return;
+                if (!(await this.ensureReady())) return;
+                try { this.errorSynth.triggerAttackRelease('D2', '8n'); } catch (_) {}
+            },
+
+            toggleSfx() {
+                this.isSfxEnabled = !this.isSfxEnabled;
+                const btn = document.getElementById('btn-sfx');
+                if (btn) {
+                    btn.textContent = this.isSfxEnabled ? '🔔' : '🔕';
+                    btn.title = this.isSfxEnabled ? 'Sound Effects: ON' : 'Sound Effects: OFF';
+                    btn.classList.toggle('bg-emerald-600', this.isSfxEnabled);
+                    btn.classList.toggle('hover:bg-emerald-500', this.isSfxEnabled);
+                    btn.classList.toggle('bg-slate-400', !this.isSfxEnabled);
+                    btn.classList.toggle('hover:bg-slate-500', !this.isSfxEnabled);
+                }
+                if (this.isSfxEnabled) this.playClick();
+            },
+
+            async toggleMusic() {
+                if (!(await this.ensureReady())) return;
+                const btn = document.getElementById('btn-music');
+                try {
+                    if (this.isMusicPlaying) {
+                        Tone.Transport.pause();
+                        this.isMusicPlaying = false;
+                    } else {
+                        Tone.Transport.start();
+                        this.isMusicPlaying = true;
+                    }
+                    if (btn) {
+                        btn.title = this.isMusicPlaying ? 'Background Music: ON' : 'Background Music: OFF';
+                        btn.classList.toggle('bg-teal-600', this.isMusicPlaying);
+                        btn.classList.toggle('hover:bg-teal-500', this.isMusicPlaying);
+                        btn.classList.toggle('bg-slate-400', !this.isMusicPlaying);
+                        btn.classList.toggle('hover:bg-slate-500', !this.isMusicPlaying);
+                    }
+                } catch (_) {}
+            }
+        };
+
+        /* =====================================================================
+           5. RESPECTFUL SINGLE-VOICE AUDIO ENGINE (Ages 10-12 Fluent Standard)
+              - Female ranking: en-NZ -> en-AU -> en-GB -> en-US
+              - Age-calibrated pacing: Normal 0.96x / Steady 0.84x / Brisk 1.08x
+              - Flagship Exception: Kākāpō accent-tuned via isNonRhoticVoice()
+              - QA-Verified Longest-key-first Unicode englishSpokenMap
+           ===================================================================== */
+        const SpeechEngine = {
+            modes: [
+                { rate: 0.96, pauseMs: 260, label: 'Normal', icon: '🎙️', title: 'Voice Speed: Natural Normal 0.96× (Ages 10–12)' },
+                { rate: 0.84, pauseMs: 360, label: 'Steady', icon: '🐢', title: 'Voice Speed: Steady 0.84×' },
+                { rate: 1.08, pauseMs: 180, label: 'Brisk', icon: '⚡', title: 'Voice Speed: Brisk 1.08×' }
+            ],
+            modeIndex: 0,
+            voices: [],
+            selectedVoice: null,
+            userLockedVoice: false,
+            isSpeaking: false,
+            activeTargetEl: null,
+            sessionId: 0,
+            chunkTimer: null,
+            chunkWatchdog: null,
+            activeUtterance: null,
+
+            // QA-Verified Te Reo Māori + Sports Science phrases mapped for zero-gap, zero-doubling English TTS
+            // Note: Kākāpō is handled separately via accent-aware isNonRhoticVoice() tuning!
+            englishSpokenMap: {
+                'a game of Kī-o-Rahi or tag': 'a fast chasing or tag game',
+                'Manaakitanga, and Kaitiakitanga': 'warm respect, and active guardianship',
+                'live out Manaakitanga': 'show warm care and respect',
+                'live Manaakitanga': 'show warm care and respect',
+                'and Manaakitanga': 'and warm respect',
+                'Tino pai rawa atu': 'Outstanding work',
+                'Tino Pai Rawa Atu': 'Outstanding work',
+                'Aotearoa New Zealand': 'New Zealand',
+                'community whānau': 'community families',
+                'holistic Hauora': 'holistic wellbeing',
+                'whānau stay': 'families stay',
+                'Kī-o-Rahi': 'the traditional chasing game',
+                'Te Mātaiaho': 'the New Zealand curriculum',
+                'Te Whāriki': 'the early learning curriculum',
+                'Kaitiakitanga': 'active guardianship',
+                'Manaakitanga': 'warm respect and care',
+                'Aotearoa': 'New Zealand',
+                'Kaitiaki': 'guardian',
+                'Pīwakawaka': 'Fantail',
+                'Kia ora': 'Hello',
+                'Ka pai': 'Great work',
+                'Tino pai': 'Awesome work',
+                'Hauora': 'holistic wellbeing',
+                'Whānau': 'family',
+                'Kaiako': 'educator',
+                'Takahē': 'Takahe bird',
+                'Kererū': 'wood pigeon',
+                'Kekeno': 'fur seal',
+                'Whio': 'blue duck',
+                'Ruru': 'morepork owl',
+                'Tūī': 'Tui bird',
+                'VO₂ max': 'V O two max',
+                'VO2 max': 'V O two max',
+                'VO₂': 'V O two',
+                'VO2': 'V O two',
+                'CO₂': 'C O two',
+                '10–12': 'ten to twelve',
+                '10-12': 'ten to twelve',
+                '9–11': 'nine to eleven',
+                '9-11': 'nine to eleven',
+                '24-Hour': 'twenty four hour',
+                '24-hour': 'twenty four hour'
+            },
+
+            get pacing() {
+                return this.modes[this.modeIndex];
+            },
+
+            cyclePacing() {
+                this.modeIndex = (this.modeIndex + 1) % this.modes.length;
+                return this.pacing;
+            },
+
+            // Detects non-rhotic English accents (NZ, AU, standard GB, ZA) while excluding rhotic Scottish/Irish voices
+            isNonRhoticVoice(voice) {
+                if (!voice) return true;
+                const lang = (voice.lang || '').replace('_', '-').toLowerCase();
+                const name = (voice.name || '').toLowerCase();
+                if (name.includes('fiona') || name.includes('scottish') || name.includes('moira') || name.includes('irish')) {
+                    return false;
+                }
+                return (
+                    lang.startsWith('en-nz') ||
+                    lang.startsWith('en-au') ||
+                    lang.startsWith('en-gb') ||
+                    lang.startsWith('en-za')
+                );
+            },
+
+            // Score voices: strictly prioritise warm female en-NZ -> en-AU -> en-GB -> en-US
+            scoreVoice(voice) {
+                const lang = (voice.lang || '').replace('_', '-').toLowerCase();
+                if (!lang.startsWith('en')) return -100;
+
+                const name = (voice.name || '').toLowerCase();
+                const maleHints = [
+                    'gordon', 'daniel', 'mitchell', 'david', 'mark', 'george', 'alex', 'fred',
+                    'aaron', 'arthur', 'james', 'william', 'ryan', 'liam', 'oliver', 'thomas',
+                    'guy', 'christopher', 'eric', 'roger', 'steffan', 'rishi', 'male', 'man'
+                ];
+                const femaleHints = [
+                    'molly', 'aria', 'samantha', 'karen', 'catherine', 'natasha', 'hayley',
+                    'hazel', 'sonia', 'libby', 'martha', 'serena', 'kate', 'moira', 'jenny',
+                    'ava', 'allison', 'fiona', 'victoria', 'female', 'woman'
+                ];
+
+                let score = 0;
+                if (lang === 'en-nz') score += 400;
+                else if (lang === 'en-au') score += 300;
+                else if (lang === 'en-gb') score += 200;
+                else if (lang === 'en-us') score += 100;
+                else score += 50;
+
+                if (femaleHints.some(h => name.includes(h))) score += 45;
+                if (maleHints.some(h => name.includes(h))) score -= 180;
+                if (name.includes('natural') || name.includes('google')) score += 15;
+                return score;
+            },
+
+            updateVoiceBadge() {
+                const badge = document.getElementById('active-voice-badge');
+                if (!badge) return;
+                if (this.selectedVoice) {
+                    badge.textContent = `🎙️ Active: ${this.selectedVoice.name} (${this.selectedVoice.lang})`;
+                } else {
+                    badge.textContent = '🎙️ Active: Browser Default Voice';
+                }
+            },
+
+            loadVoices() {
+                if (!('speechSynthesis' in window)) return;
+                const rawVoices = window.speechSynthesis.getVoices() || [];
+                const enVoices = rawVoices.filter(v => (v.lang || '').toLowerCase().startsWith('en'));
+                enVoices.sort((a, b) => this.scoreVoice(b) - this.scoreVoice(a));
+                this.voices = enVoices;
+
+                if (!this.userLockedVoice && enVoices.length > 0) {
+                    this.selectedVoice = enVoices[0];
+                }
+                this.populateVoiceSelector();
+                this.updateVoiceBadge();
+            },
+
+            populateVoiceSelector() {
+                const select = document.getElementById('voice-selector');
+                if (!select) return;
+                select.textContent = '';
+
+                if (this.voices.length === 0) {
+                    const opt = document.createElement('option');
+                    opt.value = '';
+                    opt.textContent = 'Default Browser Voice (Loading...)';
+                    select.appendChild(opt);
+                    return;
+                }
+
+                this.voices.forEach((voice, idx) => {
+                    const opt = document.createElement('option');
+                    opt.value = voice.voiceURI;
+                    const recTag = idx === 0 ? ' ★ Recommended' : '';
+                    opt.textContent = `${voice.name} (${voice.lang})${recTag}`;
+                    if (this.selectedVoice && voice.voiceURI === this.selectedVoice.voiceURI) {
+                        opt.selected = true;
+                    }
+                    select.appendChild(opt);
+                });
+            },
+
+            sanitizeForSpeech(text) {
+                if (!text) return '';
+                let safe = String(text);
+
+                // Flagship Exception: Accent-aware Kākāpō pronunciation tuning (possessive & base forms)
+                const kakapoSpoken = this.isNonRhoticVoice(this.selectedVoice) ? 'Kaarkaarpaw' : 'Kaahkaahpoh';
+                safe = safe.replace(/Kākāpō's/gi, `${kakapoSpoken}'s`);
+                safe = safe.replace(/Kākāpō/gi, kakapoSpoken);
+
+                // Normalize spoken prefix notation cleanly before punctuation cleanup
+                safe = safe.replace(/"an-"/gi, 'an');
+
+                // Translate Te Reo Māori kupu & scientific notation longest-key-first
+                const sortedKeys = Object.keys(this.englishSpokenMap).sort((a, b) => b.length - a.length);
+                for (const key of sortedKeys) {
+                    const replacement = this.englishSpokenMap[key];
+                    const escaped = key.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+                    try {
+                        const re = new RegExp(`(?<![\\p{L}\\p{M}\\p{N}])(${escaped})(?![\\p{L}\\p{M}\\p{N}])`, 'giu');
+                        safe = safe.replace(re, replacement);
+                    } catch (_) {
+                        const fallbackRe = new RegExp(`(^|[^a-zA-ZāēīōūĀĒĪŌŪ0-9₂])(${escaped})(?=[^a-zA-ZāēīōūĀĒĪŌŪ0-9₂]|$)`, 'gi');
+                        safe = safe.replace(fallbackRe, `$1${replacement}`);
+                    }
+                }
+
+                // Preserve any remaining numeric ranges (e.g., 10–12, 9–11) as spoken "to" before dash normalization
+                safe = safe.replace(/(\d+)\s*[–-]\s*(\d+)/g, '$1 to $2');
+
+                // Strip emojis so TTS does not announce pictographs
+                try {
+                    safe = safe.replace(/\p{Extended_Pictographic}/gu, ' ');
+                } catch (_) {}
+
+                // Strip decorative single quotes while preserving contractions & possessives
+                safe = safe.replace(/(^|[^a-zA-ZāēīōūĀĒĪŌŪ])'([^']+)'(?=[^a-zA-ZāēīōūĀĒĪŌŪ]|$)/g, '$1$2');
+
+                // Normalize parenthetical notes and em/en dashes into natural spoken pauses
+                safe = safe.replace(/\s*\(([^)]+)\)/g, ', $1,');
+                safe = safe.replace(/\s*[—–]\s*/g, ', ');
+
+                // Lightweight post-substitution English article & duplicate-word cleanup
+                safe = safe
+                    .replace(/\b(the)\s+\1\b/gi, '$1')
+                    .replace(/\ba\s+an\b/gi, 'an')
+                    .replace(/\ban\s+a\b/gi, 'a')
+                    .replace(/\ba\s+(hour|oxygen|athlete|active|energy|aerobic|anaerobic|adaptive|aerodynamic|invisible|impulse)\b/gi, 'an $1')
+                    .replace(/\s+/g, ' ')
+                    .trim();
+
+                return safe;
+            },
+
+            clearHighlights() {
+                document.querySelectorAll('.tts-active').forEach(el => el.classList.remove('tts-active'));
+            },
+
+            stop() {
+                this.sessionId++;
+                this.isSpeaking = false;
+                this.activeTargetEl = null;
+                if (this.chunkTimer) {
+                    window.clearTimeout(this.chunkTimer);
+                    this.chunkTimer = null;
+                }
+                if (this.chunkWatchdog) {
+                    window.clearTimeout(this.chunkWatchdog);
+                    this.chunkWatchdog = null;
+                }
+                if ('speechSynthesis' in window) {
+                    try { window.speechSynthesis.cancel(); } catch (_) {}
+                }
+                this.clearHighlights();
+                this.activeUtterance = null;
+            },
+
+            toggleSpeak(text, highlightEl = null, onEndCallback = null) {
+                if (this.isSpeaking && highlightEl && this.activeTargetEl === highlightEl) {
+                    this.stop();
+                    return;
+                }
+                this.speak(text, highlightEl, onEndCallback);
+            },
+
+            speak(text, highlightEl = null, onEndCallback = null) {
+                if (!('speechSynthesis' in window)) {
+                    if (typeof onEndCallback === 'function') TimerManager.schedule(onEndCallback, 400);
+                    return;
+                }
+
+                this.stop();
+                const currentSession = this.sessionId;
+                this.isSpeaking = true;
+                this.activeTargetEl = highlightEl;
+
+                this.chunkTimer = window.setTimeout(() => {
+                    if (currentSession !== this.sessionId) return;
+                    if (!this.selectedVoice) this.loadVoices();
+
+                    try {
+                        if (window.speechSynthesis.paused) window.speechSynthesis.resume();
+                    } catch (_) {}
+
+                    const cleanText = this.sanitizeForSpeech(text);
+                    if (!cleanText) {
+                        this.stop();
+                        return;
+                    }
+
+                    const rawChunks = cleanText.match(/[^.!?]+[.!?]+|[^.!?]+$/g) || [cleanText];
+                    const chunks = rawChunks.map(c => c.trim()).filter(Boolean);
+                    const pacing = this.pacing;
+                    let idx = 0;
+
+                    const finish = () => {
+                        if (currentSession !== this.sessionId) return;
+                        if (this.chunkWatchdog) {
+                            window.clearTimeout(this.chunkWatchdog);
+                            this.chunkWatchdog = null;
+                        }
+                        this.isSpeaking = false;
+                        this.activeTargetEl = null;
+                        this.clearHighlights();
+                        this.activeUtterance = null;
+                        if (typeof onEndCallback === 'function') onEndCallback();
+                    };
+
+                    const nextChunk = () => {
+                        if (currentSession !== this.sessionId) return;
+                        if (this.chunkWatchdog) {
+                            window.clearTimeout(this.chunkWatchdog);
+                            this.chunkWatchdog = null;
+                        }
+                        if (idx >= chunks.length) {
+                            finish();
+                            return;
+                        }
+
+                        const chunkText = chunks[idx];
+                        const utt = new SpeechSynthesisUtterance(chunkText);
+                        this.activeUtterance = utt;
+                        if (this.selectedVoice) utt.voice = this.selectedVoice;
+                        utt.rate = pacing.rate;
+                        utt.pitch = 1.01;
+
+                        let chunkDone = false;
+                        const advanceChunk = () => {
+                            if (chunkDone || currentSession !== this.sessionId) return;
+                            chunkDone = true;
+                            if (this.chunkWatchdog) {
+                                window.clearTimeout(this.chunkWatchdog);
+                                this.chunkWatchdog = null;
+                            }
+                            idx++;
+                            if (idx < chunks.length) {
+                                this.chunkTimer = window.setTimeout(nextChunk, pacing.pauseMs);
+                            } else {
+                                finish();
+                            }
+                        };
+
+                        if (highlightEl && idx === 0) {
+                            utt.onstart = () => {
+                                if (currentSession === this.sessionId) highlightEl.classList.add('tts-active');
+                            };
+                        }
+
+                        utt.onend = advanceChunk;
+                        utt.onerror = () => {
+                            if (currentSession !== this.sessionId) return;
+                            finish();
+                        };
+
+                        // Mobile Chrome/Safari watchdog: recovers cleanly if browser drops onend
+                        const wordCount = Math.max(1, chunkText.split(/\s+/).length);
+                        const watchdogMs = Math.max(3200, Math.round((wordCount * 620) / pacing.rate) + 1500);
+                        this.chunkWatchdog = window.setTimeout(advanceChunk, watchdogMs);
+
+                        try {
+                            window.speechSynthesis.speak(utt);
+                        } catch (_) {
+                            finish();
+                        }
+                    };
+
+                    nextChunk();
+                }, 45);
+            }
+        };
+
+        /* =====================================================================
+           6. KĀKĀPŌ GLOBAL SPORTS SCIENCE CURRICULUM (CORE 50 / AGES 10-12)
+              - Sweller CLT: 18-32 word Aotearoa real-world field scenarios
+              - Authentic Tier 2/3 vocabulary + plausible real-world misconceptions
+              - Diagnostic Field Clues (hint) + Germane Schema Takeaways (successMsg)
+              - 10/10 Native & Endemic Aotearoa Wildlife Cast (Kākāpō leads Level 1)
+           ===================================================================== */
+        const allLevelsData = [
+            {
+                id: 1,
+                inCore50: true,
+                tier: 'The Seed',
+                title: '1. Seed: Human Movement Lab',
+                icon: '🔬',
+                subject: 'Sports Science, Cardiovascular & Muscular Systems',
+                characterId: 'svg-kakapo',
+                questions: [
+                    {
+                        conceptNumber: 1,
+                        conceptName: 'Sports Science (Evidence-Based Movement)',
+                        instruction: 'Your school athletics coach asks a sports scientist to analyse why Year 7 sprinters keep straining hamstrings. What is the main goal of sports science?',
+                        visualEmoji: '🔎',
+                        options: [
+                            'Using physiology, biomechanics, and psychology to improve safe performance and lifelong health.',
+                            'Memorising international tournament scores and ranking professional teams across different leagues.',
+                            'Testing which brand of team jersey looks brightest under stadium floodlights at night.'
+                        ],
+                        correctAnswer: 'Using physiology, biomechanics, and psychology to improve safe performance and lifelong health.',
+                        hint: 'Think like a researcher: sports science studies how body systems, movement physics, and mindset work together to keep movers safe and effective.',
+                        successMsg: 'Ka pai! Sports science combines physiology, biomechanics, nutrition, and psychology to understand human movement, prevent injury, and boost performance.'
+                    },
+                    {
+                        conceptNumber: 2,
+                        conceptName: 'Physical Activity & Hauora (Active Wellbeing)',
+                        instruction: 'Before a challenging maths exam, your class does ten minutes of brisk playground movement. Why does regular physical activity improve both body fitness and classroom learning?',
+                        visualEmoji: '🤸',
+                        options: [
+                            'Active movement boosts blood flow to the brain, strengthens organs, and lifts mood.',
+                            'Exercise temporarily drains extra energy so students feel too sleepy to feel stressed.',
+                            'Physical activity only develops leg muscles and has no measurable effect on concentration.'
+                        ],
+                        correctAnswer: 'Active movement boosts blood flow to the brain, strengthens organs, and lifts mood.',
+                        hint: 'Consider how moving your muscles affects circulation to your brain and the mood-regulating chemicals released during active play.',
+                        successMsg: 'Awesome work! Regular physical activity supports holistic Hauora—strengthening your heart and muscles while increasing brain blood flow, focus, and mood.'
+                    },
+                    {
+                        conceptNumber: 3,
+                        conceptName: 'Cardiovascular Response (The Heart Pump)',
+                        instruction: 'During an intense inter-school touch rugby match in Wellington, your heart rate jumps from 75 to 165 beats per minute. Why does your heart beat so much faster?',
+                        visualEmoji: '❤️',
+                        options: [
+                            'To pump more oxygenated blood and nutrients rapidly to your hard-working skeletal muscles.',
+                            'To push excess heat directly through your heart valves and out through your nose.',
+                            'Because running compresses your ribcage and squeezes the heart faster automatically.'
+                        ],
+                        correctAnswer: 'To pump more oxygenated blood and nutrients rapidly to your hard-working skeletal muscles.',
+                        hint: 'Working muscles burn energy fast and demand a bigger supply of oxygen and fuel—which transport system delivers them?',
+                        successMsg: 'Tino pai! Your heart increases both beat rate and pumping volume so oxygenated blood reaches working muscles rapidly during vigorous exercise.'
+                    },
+                    {
+                        conceptNumber: 4,
+                        conceptName: 'Respiratory System (Gas Exchange in the Lungs)',
+                        instruction: 'Halfway through a steep cross-country hill climb, your breathing becomes deeper and faster. What essential two-way job are your lungs performing during this effort?',
+                        visualEmoji: '💨',
+                        options: [
+                            'Absorbing extra oxygen into the blood while breathing out waste carbon dioxide.',
+                            'Storing pockets of compressed air inside your stomach to make your body feel lighter.',
+                            'Cooling down your throat while preventing nitrogen gas from entering your muscles.'
+                        ],
+                        correctAnswer: 'Absorbing extra oxygen into the blood while breathing out waste carbon dioxide.',
+                        hint: 'When muscles produce energy aerobically, they consume one vital gas from the air and release a different waste gas that must leave.',
+                        successMsg: 'Ka pai! Deeper, faster breathing increases gas exchange in the lungs—bringing in fresh oxygen and clearing out waste carbon dioxide.'
+                    },
+                    {
+                        conceptNumber: 5,
+                        conceptName: 'Skeletal Muscle Pairs (Contracting & Relaxing)',
+                        instruction: 'When you bend your elbow to shoot a netball and then straighten it to pass, how do your biceps and triceps muscles actually move the arm bones?',
+                        visualEmoji: '💪',
+                        options: [
+                            'Muscles only pull when contracting, so opposing pairs take turns pulling bones each way.',
+                            'One single muscle pushes the bone outward when straightening and pulls it back when bending.',
+                            'Bones slide apart at the elbow joint on their own while muscles hold them loosely.'
+                        ],
+                        correctAnswer: 'Muscles only pull when contracting, so opposing pairs take turns pulling bones each way.',
+                        hint: 'A muscle fibre can only shorten and pull like a cable—it can never push. So what does a joint need to move in two opposite directions?',
+                        successMsg: 'Brilliant! Skeletal muscles work in antagonistic pairs—as one contracts and pulls the bone, its partner relaxes so movement stays smooth and controlled.'
+                    }
+                ]
+            },
+            {
+                id: 2,
+                inCore50: true,
+                tier: 'The Seed',
+                title: '2. Seed: Structure, Prep & Fuel',
+                icon: '🍎',
+                subject: 'Bone Density, Warm-Up, Cool-Down & Hydration',
+                characterId: 'svg-kekeno',
+                questions: [
+                    {
+                        conceptNumber: 6,
+                        conceptName: 'Bone Mineral Density (Weight-Bearing Strength)',
+                        instruction: 'A sports physiotherapist recommends jumping, skipping, and climbing for growing 10-to-12-year-olds. Why do safe weight-bearing activities build a stronger skeleton than sitting still?',
+                        visualEmoji: '🦴',
+                        options: [
+                            'Controlled impact signals living bone cells to deposit minerals and grow denser and stronger.',
+                            'Pounding on the ground squeezes air bubbles out of hollow bones so they turn solid.',
+                            'Bones only absorb calcium while you are standing completely motionless in warm sunlight.'
+                        ],
+                        correctAnswer: 'Controlled impact signals living bone cells to deposit minerals and grow denser and stronger.',
+                        hint: 'Remember that bone is living tissue—when gentle landing forces pass through it, how do bone cells respond to handle future loads?',
+                        successMsg: 'Ka pai! Safe weight-bearing impact stimulates living bone cells to build higher bone mineral density, creating a resilient skeletal frame for life.'
+                    },
+                    {
+                        conceptNumber: 7,
+                        conceptName: 'Dynamic Warm-Up (Preparing Tissues & Joints)',
+                        instruction: 'Before a chilly morning hockey match in Dunedin, your team spends eight minutes jogging, skipping, and swinging legs dynamically. Why is a dynamic warm-up essential?',
+                        visualEmoji: '🔥',
+                        options: [
+                            'It raises muscle temperature, increases blood flow, and lubricates joints to lower injury risk.',
+                            'It tires out your fastest muscle fibres early so you do not sprint too hard.',
+                            'Holding deep, motionless stretches on cold muscles is always safer than gentle movement.'
+                        ],
+                        correctAnswer: 'It raises muscle temperature, increases blood flow, and lubricates joints to lower injury risk.',
+                        hint: 'Compare cold, stiff rubber with warm, elastic rubber—what happens to blood flow and joint fluid when you move gently before sprinting?',
+                        successMsg: 'Awesome work! A dynamic warm-up gradually elevates heart rate, warms muscle tissue, and lubricates joints so your body handles fast sport safely.'
+                    },
+                    {
+                        conceptNumber: 8,
+                        conceptName: 'Active Cool-Down (Gradual Recovery Transition)',
+                        instruction: 'Right after crossing the finish line of an 800-metre race, your coach asks you to keep walking slowly instead of collapsing onto the grass. Why does an active cool-down help?',
+                        visualEmoji: '🛬',
+                        options: [
+                            'Gentle walking keeps blood returning smoothly to your heart and lowers heart rate safely.',
+                            'Stopping immediately freezes lactic acid into hard crystals inside your running shoes.',
+                            'Walking slowly forces your muscles to burn off extra oxygen before you sit down.'
+                        ],
+                        correctAnswer: 'Gentle walking keeps blood returning smoothly to your heart and lowers heart rate safely.',
+                        hint: 'When leg muscles stop moving abruptly after a hard sprint, blood can pool in the legs—what helps pump blood steadily back up to your heart and brain?',
+                        successMsg: 'Tino pai! An active cool-down prevents dizziness by keeping leg muscles pumping blood back toward the heart while breathing and heart rate settle.'
+                    },
+                    {
+                        conceptNumber: 9,
+                        conceptName: 'Sports Nutrition (Balanced Energy & Repair)',
+                        instruction: 'You have two Saturday football games spaced three hours apart. Why do sports nutritionists recommend wholesome meals with colourful vegetables, grains, and protein rather than sugary lollies?',
+                        visualEmoji: '🥗',
+                        options: [
+                            'Balanced whole foods deliver steady energy, vitamins, and building blocks to repair working tissues.',
+                            'Sugary snacks contain zero energy at all and cannot be digested before a match.',
+                            'Eating extra salt and sugar replaces the need for sleep between back-to-back games.'
+                        ],
+                        correctAnswer: 'Balanced whole foods deliver steady energy, vitamins, and building blocks to repair working tissues.',
+                        hint: 'Think about the difference between a brief sugar spike followed by a crash versus steady fuel plus tissue-repair nutrients across a full tournament.',
+                        successMsg: 'Ka pai! Whole foods supply sustained energy, essential micronutrients, and repair materials so your performance stays strong from the first whistle to the last.'
+                    },
+                    {
+                        conceptNumber: 10,
+                        conceptName: 'Hydration Science (Fluid Balance & Performance)',
+                        instruction: 'During a hot summer cricket practice in Nelson, you forget your drink bottle and start feeling sluggish and unfocused. How does even mild dehydration affect an athlete?',
+                        visualEmoji: '💧',
+                        options: [
+                            'Lower blood volume forces the heart to work harder, slowing cooling, focus, and stamina.',
+                            'Dehydration only makes your mouth feel dry and never affects running speed or decisions.',
+                            'Drinking water during exercise slows digestion so athletes should wait until after games.'
+                        ],
+                        correctAnswer: 'Lower blood volume forces the heart to work harder, slowing cooling, focus, and stamina.',
+                        hint: 'Blood plasma is mostly water—if you lose fluid through sweat without replacing it, what happens to blood circulation, body cooling, and brain sharpness?',
+                        successMsg: 'Brilliant! Replacing sweat with regular water sips maintains blood volume, supports cooling, and protects both physical stamina and tactical decision-making.'
+                    }
+                ]
+            },
+            {
+                id: 3,
+                inCore50: true,
+                tier: 'The Sprout',
+                title: '3. Sprout: Motor Control Lab',
+                icon: '🦩',
+                subject: 'Locomotor, Stability, Object Control & Agility',
+                characterId: 'svg-kiwi',
+                questions: [
+                    {
+                        conceptNumber: 11,
+                        conceptName: 'Fundamental Locomotor Transfer',
+                        instruction: 'Primary athletes in Aotearoa practise bounding, skipping, sidestepping, and swimming rather than just one sport. Why does mastering diverse locomotor skills help young athletes thrive later?',
+                        visualEmoji: '🐇',
+                        options: [
+                            'Varied movement patterns build adaptable coordination that transfers cleanly into many different sports.',
+                            'Practising multiple ways of moving confuses muscle fibres and slows down sprinting technique.',
+                            'Locomotor skills only matter for track runners and are rarely used in team games.'
+                        ],
+                        correctAnswer: 'Varied movement patterns build adaptable coordination that transfers cleanly into many different sports.',
+                        hint: 'Think of fundamental movement skills like learning the alphabet—how does knowing many movement patterns help when you learn a brand-new sport?',
+                        successMsg: 'Ka pai! Diverse locomotor skills create a broad physical literacy foundation, helping your nervous system adapt quickly across court, field, and water sports.'
+                    },
+                    {
+                        conceptNumber: 12,
+                        conceptName: 'Dynamic & Static Balance (Stability Control)',
+                        instruction: 'After leaping to intercept a high netball pass, you must land cleanly on one foot without stepping. Which systems work together to stabilise your balance on landing?',
+                        visualEmoji: '🦩',
+                        options: [
+                            'Your inner ear, vision, core muscles, and joint sensors continuously adjust your posture.',
+                            'Locking your knees completely straight stops any wobble from travelling up your spine.',
+                            'Holding your breath tightly makes your torso heavier so gravity locks your shoe down.'
+                        ],
+                        correctAnswer: 'Your inner ear, vision, core muscles, and joint sensors continuously adjust your posture.',
+                        hint: 'Notice what happens when you bend your knee slightly and fix your eyes on a steady spot—multiple sensory and core systems collaborate to keep you upright.',
+                        successMsg: 'Awesome work! Dynamic balance combines vision, inner-ear balance organs, joint sensors, and core stability to absorb landing force cleanly.'
+                    },
+                    {
+                        conceptNumber: 13,
+                        conceptName: 'Object Control & Soft Hands (Force Absorption)',
+                        instruction: 'When catching a fast cricket ball without gloves, skilled fielders pull their hands gently back as the ball arrives. Why does "giving" with the ball make catching easier and safer?',
+                        visualEmoji: '⚽',
+                        options: [
+                            'Increasing the stopping time cushions the impact force so the ball stays in your palms.',
+                            'Pulling your hands backwards speeds up the ball so it sticks tightly by air suction.',
+                            'Holding rigid, flat hands always absorbs shock better than bending elbows slightly.'
+                        ],
+                        correctAnswer: 'Increasing the stopping time cushions the impact force so the ball stays in your palms.',
+                        hint: 'Compare dropping an egg onto concrete versus a soft pillow—spreading the stopping distance over slightly more time dramatically lowers peak impact force.',
+                        successMsg: 'Tino pai! Cushioning a ball increases stopping time and reduces peak impact force—the physics secret behind soft hands in cricket, rugby, and basketball.'
+                    },
+                    {
+                        conceptNumber: 14,
+                        conceptName: 'Visuomotor & Hand-Eye Coordination',
+                        instruction: 'During a fast badminton rally, you track the shuttlecock across the net and swing your racket to meet it mid-air. How does your nervous system achieve this split-second timing?',
+                        visualEmoji: '👀',
+                        options: [
+                            'Your eyes predict flight speed and angle so your brain fires timed motor commands.',
+                            'Your arm muscles react independently before any visual signal ever reaches your brain.',
+                            'Racket strings vibrate slightly ahead of impact to guide your wrist into position.'
+                        ],
+                        correctAnswer: 'Your eyes predict flight speed and angle so your brain fires timed motor commands.',
+                        hint: 'Because a flying shuttlecock moves fast, your brain cannot just react to where it was—it has to predict where it will be and coordinate hand timing.',
+                        successMsg: 'Ka pai! Hand-eye coordination links visual tracking, trajectory prediction, and precise motor signals so your limbs intercept moving objects accurately.'
+                    },
+                    {
+                        conceptNumber: 15,
+                        conceptName: 'Reactive Agility (Speed + Decision-Making)',
+                        instruction: 'In a game of Kī-o-Rahi or tag, a defender steps into your path and you sidestep sharply around them. How is true reactive agility different from running around fixed cones?',
+                        visualEmoji: '🦊',
+                        options: [
+                            'Agility combines rapid direction changes with reading live cues and making fast decisions.',
+                            'Agility simply measures your top sprinting speed along a straight 100-metre track.',
+                            'Running pre-planned cone drills always requires harder decision-making than reacting to opponents.'
+                        ],
+                        correctAnswer: 'Agility combines rapid direction changes with reading live cues and making fast decisions.',
+                        hint: 'Notice what changes between a predictable cone course and a real defender—you must perceive an unexpected movement and adapt your footwork immediately.',
+                        successMsg: 'Brilliant! Sports scientists define true agility as changing direction rapidly and safely in direct response to a live visual or game stimulus.'
+                    }
+                ]
+            },
+            {
+                id: 4,
+                inCore50: true,
+                tier: 'The Sprout',
+                title: '4. Sprout: Fitness Components',
+                icon: '⚡',
+                subject: 'Flexibility, Strength, Endurance, Speed & Reaction',
+                characterId: 'svg-kereru',
+                questions: [
+                    {
+                        conceptNumber: 16,
+                        conceptName: 'Flexibility & Joint Mobility (Range of Motion)',
+                        instruction: 'A competitive swimmer works regularly on shoulder mobility and ankle flexibility alongside pool laps. How does healthy joint flexibility improve swimming efficiency and safety?',
+                        visualEmoji: '🌿',
+                        options: [
+                            'It allows smooth, full-range strokes and kicks without straining surrounding tendons and ligaments.',
+                            'It permanently stretches ligaments loose so joints can bend backwards in any direction.',
+                            'Flexible swimmers need zero muscular strength because loose joints generate thrust automatically.'
+                        ],
+                        correctAnswer: 'It allows smooth, full-range strokes and kicks without straining surrounding tendons and ligaments.',
+                        hint: 'Think about how far your shoulder and ankle need to move through water cleanly—controlled range of motion pairs flexibility with joint stability.',
+                        successMsg: 'Ka pai! Optimal flexibility and mobility let joints move through their full, efficient range of motion while protecting tendons and muscles from strain.'
+                    },
+                    {
+                        conceptNumber: 17,
+                        conceptName: 'Muscular Strength (Safe Youth Force Production)',
+                        instruction: 'Your Year 7 class starts bodyweight squats, push-ups, and climbing circuits to build muscular strength. What is the safest priority for ages 10–12 when developing strength?',
+                        visualEmoji: '🏋️',
+                        options: [
+                            'Mastering clean movement technique and control using bodyweight before ever adding heavier resistance.',
+                            'Lifting the heaviest barbell possible once a week even if your back rounds slightly.',
+                            'Avoiding all pushing or climbing exercises because strength training stops children from growing.'
+                        ],
+                        correctAnswer: 'Mastering clean movement technique and control using bodyweight before ever adding heavier resistance.',
+                        hint: 'For growing bones and joints, quality movement form builds strong neuromuscular control safely—heavy max loads without technique risk injury.',
+                        successMsg: 'Awesome work! Well-supervised bodyweight and technique-first strength work builds muscular force, joint stability, and injury resistance safely for youth.'
+                    },
+                    {
+                        conceptNumber: 18,
+                        conceptName: 'Cardiorespiratory & Muscular Endurance',
+                        instruction: 'Two classmates ride the hilly Otago Rail Trail for an hour. One stays conversational and steady while the other tires quickly. Which fitness component separates their stamina?',
+                        visualEmoji: '🔋',
+                        options: [
+                            'Endurance—the ability of heart, lungs, and muscles to sustain repeated work over time.',
+                            'Reaction time—how quickly each cyclist pushes the pedal when the whistle blows.',
+                            'Maximal single-lift strength—how heavy a single rock each rider can lift once.'
+                        ],
+                        correctAnswer: 'Endurance—the ability of heart, lungs, and muscles to sustain repeated work over time.',
+                        hint: 'Look at the duration of the effort: an hour of continuous pedalling tests how efficiently your body resists fatigue over a long period.',
+                        successMsg: 'Tino pai! Endurance reflects how effectively your cardiorespiratory system and muscles sustain rhythmic effort over extended time without fatiguing early.'
+                    },
+                    {
+                        conceptNumber: 19,
+                        conceptName: 'Sprint Mechanics (Stride Frequency & Force)',
+                        instruction: 'Video analysis shows a young sprinter swinging their arms side-to-side across their chest instead of front-to-back. Why does pumping arms straight forward-and-back increase running speed?',
+                        visualEmoji: '👟',
+                        options: [
+                            'It channels energy straight ahead and counters trunk twist while legs push powerfully down.',
+                            'Swinging arms forward pulls your body through the air like rowing paddles in water.',
+                            'Arm movement has zero effect on running mechanics because speed only comes from calves.'
+                        ],
+                        correctAnswer: 'It channels energy straight ahead and counters trunk twist while legs push powerfully down.',
+                        hint: 'Watch what happens to your shoulders when you twist side-to-side—wasted sideways rotation steals energy from moving straight down the track.',
+                        successMsg: 'Ka pai! Crisp front-to-back arm drive balances leg stride torque and directs ground-pushing force straight down the track for faster sprinting.'
+                    },
+                    {
+                        conceptNumber: 20,
+                        conceptName: 'Reaction Time (Stimulus-to-Movement Speed)',
+                        instruction: 'At a Christchurch swim meet, swimmers dive off the blocks fractions of a second after the starting beep. What exact sequence occurs during that tiny reaction time window?',
+                        visualEmoji: '⚡',
+                        options: [
+                            'Ears detect the beep, the brain processes the cue, and nerves fire leg muscles.',
+                            'Sound waves bounce directly off the water surface and physically push the swimmer forward.',
+                            'Leg muscles trigger automatically from the vibration before the brain receives any signal.'
+                        ],
+                        correctAnswer: 'Ears detect the beep, the brain processes the cue, and nerves fire leg muscles.',
+                        hint: 'Trace the biological pathway from the moment the sound enters the ear to the instant the quadriceps contract on the starting block.',
+                        successMsg: 'Brilliant! Reaction time measures the lightning-fast chain from sensory detection to brain processing and motor-nerve firing—and focused practice sharpens it.'
+                    }
+                ]
+            },
+            {
+                id: 5,
+                inCore50: true,
+                tier: 'The Sprout',
+                title: '5. Sprout: Biomechanics & Cooling',
+                icon: '🌍',
+                subject: 'Gravity, Force, Friction, Levers & Thermoregulation',
+                characterId: 'svg-kea',
+                questions: [
+                    {
+                        conceptNumber: 21,
+                        conceptName: 'Gravity & Projectile Arc (Release Angle)',
+                        instruction: 'When shooting a basketball from mid-range, players arc the ball upward instead of throwing it dead flat. Why is an upward arc essential when gravity acts on every shot?',
+                        visualEmoji: '🌍',
+                        options: [
+                            'Gravity continuously pulls the ball downward, so a higher arc creates a clean entry angle.',
+                            'Gravity only switches on after a ball reaches the highest point of its flight.',
+                            'Throwing higher reduces Earth’s gravitational pull so the ball slows down near the hoop.'
+                        ],
+                        correctAnswer: 'Gravity continuously pulls the ball downward, so a higher arc creates a clean entry angle.',
+                        hint: 'Gravity pulls downward from the very instant the ball leaves your fingertips—think about the size of the hoop target from a steeper entry angle.',
+                        successMsg: 'Ka pai! Because gravity accelerates every projectile downward throughout flight, a balanced upward release angle gives the ball a wider target into the hoop.'
+                    },
+                    {
+                        conceptNumber: 22,
+                        conceptName: 'Force & Acceleration (Newton’s Second Law)',
+                        instruction: 'A football striker kicks a light size-3 ball and a heavier size-5 ball with the exact same kicking force. According to movement physics, why does the lighter ball accelerate faster?',
+                        visualEmoji: '🚀',
+                        options: [
+                            'For the same applied force, an object with smaller mass gains greater acceleration.',
+                            'Lighter balls have smoother stitching that removes air resistance completely during flight.',
+                            'Heavier balls always accelerate faster because extra weight pushes them forward through air.'
+                        ],
+                        correctAnswer: 'For the same applied force, an object with smaller mass gains greater acceleration.',
+                        hint: 'Think about pushing an empty supermarket trolley versus a full one with the same effort—how does mass affect how quickly speed changes?',
+                        successMsg: 'Awesome work! That is Newton’s second law in action: acceleration increases with greater applied force and decreases when an object has greater mass.'
+                    },
+                    {
+                        conceptNumber: 23,
+                        conceptName: 'Friction & Traction (Surface-Specific Footwear)',
+                        instruction: 'Why do rugby players wear studded boots on wet grass in Hamilton while basketball players wear flat, patterned rubber soles on polished wooden courts?',
+                        visualEmoji: '👟',
+                        options: [
+                            'Each sole matches its surface to maximise grip friction for safe sprinting and braking.',
+                            'Metal or plastic studs are designed to make players slide further after every tackle.',
+                            'Flat court shoes reduce friction to zero so players glide effortlessly like ice skaters.'
+                        ],
+                        correctAnswer: 'Each sole matches its surface to maximise grip friction for safe sprinting and braking.',
+                        hint: 'Think about how soft mud behaves compared with polished hardwood—what kind of sole design locks onto each surface without slipping?',
+                        successMsg: 'Tino pai! Athletes match footwear tread to surface physics so optimal friction gives them reliable traction to accelerate, cut, and stop safely.'
+                    },
+                    {
+                        conceptNumber: 24,
+                        conceptName: 'Biomechanical Levers (Arm Length & Tip Speed)',
+                        instruction: 'A softball pitcher winds up with a long, extended arm rather than flicking the ball from beside their ribs. How does a longer biomechanical lever increase throwing speed?',
+                        visualEmoji: '🥎',
+                        options: [
+                            'A longer lever sweeps a wider arc in the same time, generating higher tip velocity.',
+                            'Extending the arm makes the softball temporarily lighter before it leaves your fingers.',
+                            'Shortening your arm always produces greater launch speed than a full lever swing.'
+                        ],
+                        correctAnswer: 'A longer lever sweeps a wider arc in the same time, generating higher tip velocity.',
+                        hint: 'Picture a spinning bicycle wheel: a reflector on the outer rim travels a much greater distance per turn than a mark near the centre hub.',
+                        successMsg: 'Ka pai! Longer body levers and sports rackets travel a greater arc in the same rotation time, transferring much higher velocity to the ball.'
+                    },
+                    {
+                        conceptNumber: 25,
+                        conceptName: 'Thermoregulation & Evaporative Cooling',
+                        instruction: 'Halfway through a humid Saturday netball tournament in Auckland, your skin is drenched in sweat. How does sweating actually cool your working body down?',
+                        visualEmoji: '💦',
+                        options: [
+                            'As liquid sweat evaporates into the air, it pulls heat energy away from your skin.',
+                            'Sweat leaves your pores freezing cold, directly chilling the muscles underneath your skin.',
+                            'Sweat forms a shiny waterproof shield on your skin that reflects sunlight back away.'
+                        ],
+                        correctAnswer: 'As liquid sweat evaporates into the air, it pulls heat energy away from your skin.',
+                        hint: 'Think about why stepping into a breeze feels chilly right after swimming—the cooling effect happens when liquid turns into vapour.',
+                        successMsg: 'Brilliant! That is evaporative cooling—a vital thermoregulation mechanism. Staying hydrated with water keeps this heat-release system protecting you.'
+                    }
+                ]
+            },
+            {
+                id: 6,
+                inCore50: true,
+                tier: 'The Sprout',
+                title: '6. Sprout: Recovery & Ethics',
+                icon: '🤝',
+                subject: 'Sleep Repair, Macros, Pain Signals & Fair Play',
+                characterId: 'svg-whio',
+                questions: [
+                    {
+                        conceptNumber: 26,
+                        conceptName: 'Sleep Architecture & Athletic Recovery',
+                        instruction: 'A Year 7 rower trains hard all week but stays up gaming until midnight and only sleeps six hours. Why do sports scientists insist on 9–11 hours of sleep for ages 10–12?',
+                        visualEmoji: '😴',
+                        options: [
+                            'Deep sleep releases growth hormones that repair muscles and consolidates newly practised motor skills.',
+                            'Sleep only rests your eyes and has no link to reaction time or injury risk.',
+                            'Extra sports drinks at breakfast can fully replace missed hours of deep night sleep.'
+                        ],
+                        correctAnswer: 'Deep sleep releases growth hormones that repair muscles and consolidates newly practised motor skills.',
+                        hint: 'Think about what happens inside both your muscles and your brain’s memory centres during deep, uninterrupted night-time sleep.',
+                        successMsg: 'Ka pai! Sleeping nine to eleven hours powers tissue repair, immune protection, sharp reaction time, and overnight motor-skill memory consolidation.'
+                    },
+                    {
+                        conceptNumber: 27,
+                        conceptName: 'Macronutrients (Carbohydrates & Protein Roles)',
+                        instruction: 'After a demanding Saturday rugby match, your whānau prepares brown rice, roast vegetables, and grilled salmon. How do carbohydrates and protein play distinct jobs in your recovery?',
+                        visualEmoji: '🍌',
+                        options: [
+                            'Carbohydrates refill muscle glycogen energy stores, while protein supplies amino acids to repair fibres.',
+                            'Protein provides instant sprinting fuel, while carbohydrates harden bones overnight during deep sleep.',
+                            'Athletes should eat only protein after games because carbohydrates slow down muscle recovery.'
+                        ],
+                        correctAnswer: 'Carbohydrates refill muscle glycogen energy stores, while protein supplies amino acids to repair fibres.',
+                        hint: 'Separate the two jobs after hard sport: one macronutrient tops up your empty fuel tanks, while the other brings bricks to rebuild microscopic muscle wear.',
+                        successMsg: 'Awesome work! Carbohydrates restore stored glycogen fuel for tomorrow’s energy, and protein provides amino acids to rebuild and strengthen worked muscles.'
+                    },
+                    {
+                        conceptNumber: 28,
+                        conceptName: 'Interpreting Pain Signals (Injury Prevention)',
+                        instruction: 'During athletics training, you feel mild muscle tiredness in your calves, then a sudden sharp twinge in your ankle when landing. How should you distinguish these two signals?',
+                        visualEmoji: '🔔',
+                        options: [
+                            'Mild fatigue is normal effort, whereas sharp joint pain is a warning to stop immediately.',
+                            'Sharp ankle pain always means a muscle is growing stronger and you should sprint faster.',
+                            'All sensations of tiredness mean serious injury, so athletes should stop whenever muscles warm.'
+                        ],
+                        correctAnswer: 'Mild fatigue is normal effort, whereas sharp joint pain is a warning to stop immediately.',
+                        hint: 'Sports scientists separate general working fatigue from sharp, localised joint pain—one signals honest effort, the other warns of potential tissue damage.',
+                        successMsg: 'Tino pai! Listening wisely to pain protects your body: report sharp, sudden, or joint-specific pain right away so small issues never become long injuries.'
+                    },
+                    {
+                        conceptNumber: 29,
+                        conceptName: 'Team Cohesion & Tactical Communication',
+                        instruction: 'In a tight mixed-age basketball semifinal, one player tries to dribble past every defender alone while teammates stand open. Why does collaborative teamwork outperform solo play?',
+                        visualEmoji: '🙌',
+                        options: [
+                            'Passing and clear calls stretch defenders, create higher-percentage chances, and share physical workload.',
+                            'Solo players always score more points because passing slows down the ball across court.',
+                            'Teamwork is mainly for friendliness and rarely improves tactical performance in competitive sport.'
+                        ],
+                        correctAnswer: 'Passing and clear calls stretch defenders, create higher-percentage chances, and share physical workload.',
+                        hint: 'Think about a pass travelling across the court versus a single dribbler—which moves faster and forces defenders to cover more space?',
+                        successMsg: 'Ka pai! Strong teamwork combines communication, trust, and smart passing—moving the ball faster than any single defender and lifting every teammate’s game.'
+                    },
+                    {
+                        conceptNumber: 30,
+                        conceptName: 'Sportsmanship & Manaakitanga (Ethical Play)',
+                        instruction: 'During an unrefereed school volleyball match, the ball grazes your fingertip before landing out, and nobody else noticed. What demonstrates true sportsmanship and Manaakitanga?',
+                        visualEmoji: '🏅',
+                        options: [
+                            'Calling the touch honestly, respecting opponents, and valuing fair integrity over a cheap point.',
+                            'Staying silent because bending rules is acceptable whenever an official misses the call.',
+                            'Arguing loudly with the other team so they lose focus on the next serve.'
+                        ],
+                        correctAnswer: 'Calling the touch honestly, respecting opponents, and valuing fair integrity over a cheap point.',
+                        hint: 'Real sporting character shows up when nobody is watching—what builds lasting trust and Manaakitanga across your whole community?',
+                        successMsg: 'Brilliant! True champions uphold honesty, respect officials and opponents, and live Manaakitanga—knowing how you play matters more than any scoreboard.'
+                    }
+                ]
+            },
+            {
+                id: 7,
+                inCore50: true,
+                tier: 'The Stem',
+                title: '7. Stem: Energy & Adaptation',
+                icon: '🫀',
+                subject: 'Heart Rate Zones, Energy Systems, VO₂ max & Supercompensation',
+                characterId: 'svg-tui',
+                questions: [
+                    {
+                        conceptNumber: 31,
+                        conceptName: 'Heart Rate & Pulse Monitoring',
+                        instruction: 'In PE class, you count your wrist pulse for 15 seconds right after shuttle runs and multiply by four. Why do sports scientists track both resting and recovery heart rate?',
+                        visualEmoji: '⏱️',
+                        options: [
+                            'It measures exercise intensity and shows how quickly a fitter heart recovers after effort.',
+                            'A faster resting heart rate while sitting calmly always proves an athlete is fitter.',
+                            'Counting your pulse measures how much water is stored inside your wrist tendons.'
+                        ],
+                        correctAnswer: 'It measures exercise intensity and shows how quickly a fitter heart recovers after effort.',
+                        hint: 'A stronger heart pumps more blood per beat, so it beats fewer times at rest and drops back down more quickly after exercise stops.',
+                        successMsg: 'Ka pai! Tracking pulse rate lets you gauge training intensity, and a lower resting rate plus faster post-exercise drop are classic signs of strong aerobic fitness.'
+                    },
+                    {
+                        conceptNumber: 32,
+                        conceptName: 'Aerobic vs. Anaerobic Energy Systems',
+                        instruction: 'Compare a 60-metre all-out sprint with a steady 20-minute jog along the waterfront. How do your body’s anaerobic and aerobic energy systems power these two very different efforts?',
+                        visualEmoji: '⚙️',
+                        options: [
+                            'Anaerobic energy delivers rapid short bursts without oxygen; aerobic uses oxygen for sustained effort.',
+                            'Aerobic energy only powers sprints under ten seconds, while anaerobic energy powers long hikes.',
+                            'Your body switches off all oxygen use permanently whenever you start jogging briskly.'
+                        ],
+                        correctAnswer: 'Anaerobic energy delivers rapid short bursts without oxygen; aerobic uses oxygen for sustained effort.',
+                        hint: 'Notice the prefix "an-" means without: one system unlocks quick explosive power for seconds, while the other burns steady fuel with oxygen for minutes or hours.',
+                        successMsg: 'Awesome work! Your anaerobic system fuels explosive short sprints without waiting for oxygen, while your aerobic system uses oxygen to power long-distance endurance.'
+                    },
+                    {
+                        conceptNumber: 33,
+                        conceptName: 'Oxygen Transport & VO₂ max Efficiency',
+                        instruction: 'Endurance athletes train to boost their VO₂ max—the maximum rate their body takes in and uses oxygen. Which biological chain delivers oxygen from outside air right into working muscle cells?',
+                        visualEmoji: '🚚',
+                        options: [
+                            'Lungs load oxygen onto haemoglobin in red blood cells, which circulation delivers to muscles.',
+                            'Air travels directly down hollow tubes inside arm and leg bones straight to muscles.',
+                            'Skin pores absorb extra oxygen from the wind whenever an athlete runs faster.'
+                        ],
+                        correctAnswer: 'Lungs load oxygen onto haemoglobin in red blood cells, which circulation delivers to muscles.',
+                        hint: 'Trace the relay hand-off: from air sacs in the lungs onto specialised red transport cells pumped by the heart through blood vessels.',
+                        successMsg: 'Tino pai! Higher VO₂ max reflects an upgraded oxygen delivery chain—stronger lungs, richer blood transport, and muscles skilled at extracting oxygen for energy.'
+                    },
+                    {
+                        conceptNumber: 34,
+                        conceptName: 'Training Adaptation (Progressive Overload)',
+                        instruction: 'At the start of Term 1, jogging two kilometres leaves you breathless, yet six weeks of gradual practice makes the same run comfortable. What biological process caused this change?',
+                        visualEmoji: '🚲',
+                        options: [
+                            'Adaptation—your heart, blood vessels, and muscles remodel stronger to handle repeated gradual challenge.',
+                            'Gravity becomes slightly weaker on familiar tracks once your shoes learn the surface.',
+                            'Your lungs permanently shrink so they require far less oxygen for the same speed.'
+                        ],
+                        correctAnswer: 'Adaptation—your heart, blood vessels, and muscles remodel stronger to handle repeated gradual challenge.',
+                        hint: 'When you challenge your body safely and gradually over weeks, how do living cells respond so the next workout feels more manageable?',
+                        successMsg: 'Ka pai! Progressive overload triggers positive adaptation—your heart pumps more blood per beat and muscle cells build extra energy factories called mitochondria.'
+                    },
+                    {
+                        conceptNumber: 35,
+                        conceptName: 'Rest Days & Supercompensation (Recovery Science)',
+                        instruction: 'A keen young swimmer wants to train at maximum intensity seven days a week with zero rest days. Why do sports scientists warn that skipping recovery actually reduces performance?',
+                        visualEmoji: '🛋️',
+                        options: [
+                            'Fitness upgrades happen during rest; without recovery, fatigue accumulates and injury risk climbs.',
+                            'Muscles only rebuild stronger while you are actively swimming your hardest laps.',
+                            'Taking even one rest day per week erases all fitness gained during the month.'
+                        ],
+                        correctAnswer: 'Fitness upgrades happen during rest; without recovery, fatigue accumulates and injury risk climbs.',
+                        hint: 'Training is the signal that challenges tissues, but rebuilding them slightly stronger than before requires calm repair time and nutrition.',
+                        successMsg: 'Brilliant! Training challenges your body, while rest days allow supercompensation—repairing tissues slightly stronger than before and preventing overtraining.'
+                    }
+                ]
+            },
+            {
+                id: 8,
+                inCore50: true,
+                tier: 'The Stem',
+                title: '8. Stem: Applied Physics & Skill',
+                icon: '🏄',
+                subject: 'Centre of Gravity, Momentum, Aerodynamics & Motor Memory',
+                characterId: 'svg-ruru',
+                questions: [
+                    {
+                        conceptNumber: 36,
+                        conceptName: 'Centre of Gravity & Base of Support',
+                        instruction: 'When surfing a choppy wave at Raglan or bracing in a rugby tackle, athletes widen their stance and bend their knees. Why does this body position dramatically improve stability?',
+                        visualEmoji: '🏄',
+                        options: [
+                            'It lowers your centre of gravity and widens your base of support against tipping.',
+                            'Bending knees increases your body mass so Earth’s gravity pulls twice as hard.',
+                            'Standing tall with feet pressed together always creates the widest base of support.'
+                        ],
+                        correctAnswer: 'It lowers your centre of gravity and widens your base of support against tipping.',
+                        hint: 'Compare a tall, narrow vase with a wide, low pyramid—which one takes far more sideways force to knock over?',
+                        successMsg: 'Ka pai! Lowering your centre of gravity over a wider base of support increases stability, making it much harder for waves or defenders to tip you off balance.'
+                    },
+                    {
+                        conceptNumber: 37,
+                        conceptName: 'Linear Momentum & Safe Deceleration',
+                        instruction: 'During an indoor court game, you sprint at full speed toward a sideline wall and need to stop sharply. Why does stopping from a sprint require lower hips and multiple braking steps?',
+                        visualEmoji: '🎳',
+                        options: [
+                            'High speed creates large momentum, so gradual braking steps absorb force safely without joint strain.',
+                            'Stopping dead on one locked leg instantly cancels momentum with zero stress on knees.',
+                            'Momentum only applies to rolling balls and never affects running human bodies.'
+                        ],
+                        correctAnswer: 'High speed creates large momentum, so gradual braking steps absorb force safely without joint strain.',
+                        hint: 'Momentum equals mass multiplied by velocity—to reduce large momentum safely without twisting a knee, you must spread braking force over several controlled steps.',
+                        successMsg: 'Awesome work! Managing momentum with low hips and quick deceleration steps absorbs stopping force safely and protects ankles and knees during fast court play.'
+                    },
+                    {
+                        conceptNumber: 38,
+                        conceptName: 'Aerodynamics & Fluid Drag Reduction',
+                        instruction: 'In competitive road cycling and downhill skiing, athletes tuck into a streamlined crouch and wear smooth helmets. What invisible physics force are they engineering their posture to minimise?',
+                        visualEmoji: '🚴',
+                        options: [
+                            'Aerodynamic drag—air resistance pushing backward against a wide, upright frontal surface area.',
+                            'Magnetic friction pulling metal bicycle frames backward toward the asphalt road.',
+                            'Centrifugal gravity lifting cyclists upward whenever they pedal faster than twenty kilometres per hour.'
+                        ],
+                        correctAnswer: 'Aerodynamic drag—air resistance pushing backward against a wide, upright frontal surface area.',
+                        hint: 'Hold your hand flat versus sideways out into a strong Wellington wind—reducing the frontal surface area lets air flow smoothly around you.',
+                        successMsg: 'Tino pai! Streamlined posture shrinks frontal surface area and reduces turbulent air drag, letting cyclists, swimmers, and skiers conserve huge amounts of energy.'
+                    },
+                    {
+                        conceptNumber: 39,
+                        conceptName: 'Follow-Through Mechanics (Accuracy & Safety)',
+                        instruction: 'Whether striking a cricket drive, bowling, or passing a rugby ball, coaches emphasise a smooth follow-through after release. What two biomechanical jobs does a follow-through accomplish?',
+                        visualEmoji: '🏏',
+                        options: [
+                            'It prevents premature braking before release and decelerates moving joints smoothly afterward.',
+                            'It steers the ball through the air by sending invisible wind currents after release.',
+                            'Stopping your arm abruptly right at ball contact always produces maximum accuracy.'
+                        ],
+                        correctAnswer: 'It prevents premature braking before release and decelerates moving joints smoothly afterward.',
+                        hint: 'If your brain prepares to stop your arm too early, you slow down before release—and snapping to a sudden halt after release jars shoulder and elbow tissues.',
+                        successMsg: 'Ka pai! A clean follow-through maintains top speed right through release, keeps alignment on target, and lets muscles decelerate joints safely.'
+                    },
+                    {
+                        conceptNumber: 40,
+                        conceptName: 'Motor Learning & Muscle Memory Pathways',
+                        instruction: 'When you first learn a layup or freestyle tumble turn, every step feels awkward—yet after weeks of focused practice, it feels automatic. Where is "muscle memory" actually stored?',
+                        visualEmoji: '🛣️',
+                        options: [
+                            'In insulated brain and nervous-system pathways strengthened by repeated, accurate practice.',
+                            'Inside tiny memory pockets stored directly within your biceps and calf muscle tissue.',
+                            'In your shoelaces and equipment once they mould to your personal foot shape.'
+                        ],
+                        correctAnswer: 'In insulated brain and nervous-system pathways strengthened by repeated, accurate practice.',
+                        hint: 'Muscles themselves cannot think or remember—which organ builds faster, smoother signal highways every time you rehearse a skill accurately?',
+                        successMsg: 'Brilliant! "Muscle memory" really lives in your brain and spinal cord—focused, quality practice strengthens motor pathways so complex skills run smoothly on autopilot.'
+                    }
+                ]
+            },
+            {
+                id: 9,
+                inCore50: true,
+                tier: 'The Stem',
+                title: '9. Stem: Mind, Senses & Inclusion',
+                icon: '🧠',
+                subject: 'Proprioception, Flow, Visualisation, Nerves & Adaptive Tech',
+                characterId: 'svg-takahe',
+                questions: [
+                    {
+                        conceptNumber: 41,
+                        conceptName: 'Proprioception (Internal Body Awareness)',
+                        instruction: 'A gymnast flips in mid-air and spots the landing mat accurately without looking down at their feet. Which sensory system continuously informs the brain about joint angles and limb position?',
+                        visualEmoji: '🧭',
+                        options: [
+                            'Proprioception—microscopic position receptors inside muscles, tendons, and joints signalling the brain.',
+                            'Echolocation—bouncing quiet clicking sounds off the gym floor to judge height.',
+                            'External wind pressure measuring exactly how far each knee is bent during flight.'
+                        ],
+                        correctAnswer: 'Proprioception—microscopic position receptors inside muscles, tendons, and joints signalling the brain.',
+                        hint: 'Close your eyes and raise your elbow to shoulder height—you still know exactly where your arm is thanks to internal position sensors in muscles and joints.',
+                        successMsg: 'Ka pai! Proprioception is your body’s internal GPS—receptors in joints and muscles constantly update your brain on limb position for crisp balance and injury protection.'
+                    },
+                    {
+                        conceptNumber: 42,
+                        conceptName: 'Attentional Focus & Flow State',
+                        instruction: 'During a close tennis rally, you stop worrying about the noisy crowd and become completely absorbed in watching the ball cleanly. What psychological state helps skills feel effortless?',
+                        visualEmoji: '🔦',
+                        options: [
+                            'Flow—focused attention matched to an exciting challenge, filtering out distracting worries.',
+                            'Daydreaming—letting your mind drift to unrelated homework so your body forgets the score.',
+                            'Hyper-tension—clenching every muscle tightly while worrying about every possible mistake.'
+                        ],
+                        correctAnswer: 'Flow—focused attention matched to an exciting challenge, filtering out distracting worries.',
+                        hint: 'Think of shining a calm spotlight on the task right in front of you—when challenge matches your skills and distractions fade, performance peaks.',
+                        successMsg: 'Awesome work! Flow happens when clear goals, matched challenge, and present-moment focus unite—letting trained skills run smoothly without overthinking.'
+                    },
+                    {
+                        conceptNumber: 43,
+                        conceptName: 'Mental Rehearsal & Visualisation',
+                        instruction: 'Before attempting a high-jump bar, an athlete pauses, closes their eyes, and vividly imagines every stride, plant, and arch. Why does mental visualisation measurably improve real performance?',
+                        visualEmoji: '🎬',
+                        options: [
+                            'Vivid mental imagery activates many of the same brain motor pathways used in real movement.',
+                            'Closing your eyes lowers gravity slightly for the first five seconds of your run-up.',
+                            'Visualisation only works as a superstition and causes zero measurable activity in the brain.'
+                        ],
+                        correctAnswer: 'Vivid mental imagery activates many of the same brain motor pathways used in real movement.',
+                        hint: 'Brain scans show that rehearsing a movement vividly in your mind lights up surprisingly similar neural circuits to physically performing it.',
+                        successMsg: 'Tino pai! Mental rehearsal primes real motor pathways, sharpens tactical confidence, and even helps injured athletes maintain skill patterns while recovering.'
+                    },
+                    {
+                        conceptNumber: 44,
+                        conceptName: 'Arousal Regulation (Channelling Adrenaline)',
+                        instruction: 'Right before stepping onto the starting line of a regional race in Queenstown, your palms feel sweaty and your heart flutters. How do sports psychologists teach athletes to handle pre-game nerves?',
+                        visualEmoji: '🦋',
+                        options: [
+                            'Recognise adrenaline as readiness fuel and use slow exhales to keep focus calm.',
+                            'Assume butterflies mean you are unprepared and try to suppress all excitement completely.',
+                            'Hold your breath as long as possible to force your heart rate down to resting.'
+                        ],
+                        correctAnswer: 'Recognise adrenaline as readiness fuel and use slow exhales to keep focus calm.',
+                        hint: 'Pre-race adrenaline wakes up blood flow and alertness—pairing a positive reframe with slow, steady breathing keeps you in the optimal performance zone.',
+                        successMsg: 'Ka pai! Pre-competition adrenaline sharpens alertness and energy; slow, controlled breathing turns jitters into calm, focused readiness.'
+                    },
+                    {
+                        conceptNumber: 45,
+                        conceptName: 'Adaptive Sport Engineering & Inclusive Tech',
+                        instruction: 'Carbon-fibre running blades, cambered sports wheelchairs, and audible goalballs transform modern para-sport. What core sports science principle drives adaptive equipment innovation?',
+                        visualEmoji: '🦽',
+                        options: [
+                            'Engineering biomechanics and sensory cues around human diversity so every athlete can compete fully.',
+                            'Creating simplified sidelines games so para-athletes never experience high-speed competition.',
+                            'Replacing human skill and training effort with battery-powered motors inside sports equipment.'
+                        ],
+                        correctAnswer: 'Engineering biomechanics and sensory cues around human diversity so every athlete can compete fully.',
+                        hint: 'Think of how springy carbon blades store and return elastic energy or how bells inside a goalball use sound cues—smart engineering unlocks high-level athletic skill.',
+                        successMsg: 'Brilliant! Adaptive sports engineering applies biomechanics, materials science, and sensory design so athletes of all abilities train, compete, and excel.'
+                    }
+                ]
+            },
+            {
+                id: 10,
+                inCore50: true,
+                tier: 'The Bloom',
+                title: '10. Bloom: Lifelong Movement Leader',
+                icon: '🌟',
+                subject: '24-Hour Guidelines, Inclusive Design, Resilience & Leadership',
+                characterId: 'svg-piwakawaka',
+                questions: [
+                    {
+                        conceptNumber: 46,
+                        conceptName: 'WHO 24-Hour Movement Balance',
+                        instruction: 'As a Junior Sports Scientist auditing your weekly routine, what combination best meets World Health Organization 24-hour movement guidelines for 10-to-12-year-olds?',
+                        visualEmoji: '⏰',
+                        options: [
+                            'At least 60 daily minutes of active movement, broken-up screen sitting, and 9–11 hours sleep.',
+                            'One intense three-hour Saturday workout followed by six completely sedentary days on screens.',
+                            'Skipping sleep to fit in extra late-night training sessions before early school mornings.'
+                        ],
+                        correctAnswer: 'At least 60 daily minutes of active movement, broken-up screen sitting, and 9–11 hours sleep.',
+                        hint: 'Healthy living looks at the whole 24-hour clock—balancing daily active movement, limiting long unbroken sitting, and protecting full restorative sleep.',
+                        successMsg: 'Ka pai! The 24-hour movement approach weaves daily active play, regular sitting breaks, and nine to eleven hours of sleep into one healthy rhythm.'
+                    },
+                    {
+                        conceptNumber: 47,
+                        conceptName: 'Inclusive Game Design (STEP Adaptation Model)',
+                        instruction: 'You are leading a lunchtime invasion game with friends of mixed heights, abilities, and one classmate using a wheelchair. How can you apply inclusive game design so everyone thrives?',
+                        visualEmoji: '🌈',
+                        options: [
+                            'Adjust space, rules, targets, or equipment creatively so every player stays challenged and involved.',
+                            'Assign the classmate in a wheelchair permanently as scorekeeper so the rules stay unchanged.',
+                            'Remove all scoring and strategy so nobody has to move quickly or make decisions.'
+                        ],
+                        correctAnswer: 'Adjust space, rules, targets, or equipment creatively so every player stays challenged and involved.',
+                        hint: 'Coaches use the STEP framework (Space, Task, Equipment, People) to adapt games creatively while keeping real challenge and joy alive for every participant.',
+                        successMsg: 'Awesome work! Thoughtful adjustments to space, rules, and equipment live out Manaakitanga—ensuring every friend experiences genuine challenge, belonging, and fun.'
+                    },
+                    {
+                        conceptNumber: 48,
+                        conceptName: 'Psychological Resilience & Growth Mindset',
+                        instruction: 'After missing a crucial penalty kick in a tournament, a young footballer reflects calmly on foot placement instead of quitting. Why is a growth mindset a defining trait of resilient athletes?',
+                        visualEmoji: '🌱',
+                        options: [
+                            'Treating setbacks as useful feedback turns mistakes into targeted practice and stronger future skills.',
+                            'Resilient athletes never feel disappointed and pretend losses never happened at all.',
+                            'Blaming teammates, referees, or weather protects confidence better than honest self-reflection.'
+                        ],
+                        correctAnswer: 'Treating setbacks as useful feedback turns mistakes into targeted practice and stronger future skills.',
+                        hint: 'Notice how scientists treat an unexpected experiment result—not as failure, but as valuable data guiding the next improvement.',
+                        successMsg: 'Tino pai! Resilience means feeling the setback honestly, extracting one specific lesson from the data, and returning to practice with courage and curiosity.'
+                    },
+                    {
+                        conceptNumber: 49,
+                        conceptName: 'Sports Science Across Modern Society',
+                        instruction: 'Beyond Olympic stadiums, where else do sports science principles like ergonomics, hydration, biomechanics, and conditioning protect real people across Aotearoa and the world?',
+                        visualEmoji: '👩‍🚀',
+                        options: [
+                            'Supporting firefighters, physiotherapists, astronauts, dancers, older adults, and active community whānau.',
+                            'Only inside professional football clubs that own million-dollar tracking cameras and gyms.',
+                            'Strictly for teenage sprinters preparing for national track-and-field championship trials.'
+                        ],
+                        correctAnswer: 'Supporting firefighters, physiotherapists, astronauts, dancers, older adults, and active community whānau.',
+                        hint: 'Think of everyone who relies on safe lifting, heat management, balance rehabilitation, or zero-gravity bone protection in daily life and careers.',
+                        successMsg: 'Ka pai! Sports science reaches far beyond stadiums—helping astronauts protect bones, firefighters manage heat, physios rebuild mobility, and whānau stay active for life.'
+                    },
+                    {
+                        conceptNumber: 50,
+                        conceptName: 'Lifelong Movement Agency & Kaitiakitanga',
+                        instruction: 'Completing all 50 concepts with Kākāpō, how can you act as a true Kaitiaki of movement and Hauora in your school, sports club, and community?',
+                        visualEmoji: '👑',
+                        options: [
+                            'Care for your body with evidence, include every mover fairly, and champion joyful lifelong activity.',
+                            'Focus exclusively on winning trophies this season even if teammates feel left out.',
+                            'Keep everything you learned hidden so rivals cannot discover warm-ups or hydration science.'
+                        ],
+                        correctAnswer: 'Care for your body with evidence, include every mover fairly, and champion joyful lifelong activity.',
+                        hint: 'Think about how Kaitiakitanga brings together personal wellbeing, scientific curiosity, and caring leadership for the whole community.',
+                        successMsg: 'Tino pai rawa atu! You are a Master Movement Scientist—using evidence, Manaakitanga, and Kaitiakitanga to keep yourself and your community active for life!'
+                    }
+                ]
+            }
+        ];
+
+        /* =====================================================================
+           7. DOM HELPERS (Zero dynamic innerHTML: strictly textContent & cloneNode)
+           ===================================================================== */
+        function mountTemplate(targetEl, templateId) {
+            if (!targetEl) return;
+            targetEl.textContent = '';
+            const tpl = document.getElementById(templateId);
+            if (tpl && tpl.content) {
+                targetEl.appendChild(tpl.content.cloneNode(true));
+            }
+        }
+
+        function burstSportsConfetti(x, y) {
+            const symbols = ['🏅', '⭐', '⚽', '🌟', '💚', '⚡', '🌿'];
+            for (let i = 0; i < 24; i++) {
+                const particle = document.createElement('div');
+                particle.textContent = symbols[Math.floor(Math.random() * symbols.length)];
+                particle.className = 'particle drop-shadow-md';
+                particle.style.left = x + 'px';
+                particle.style.top = y + 'px';
+
+                const angle = Math.random() * Math.PI * 2;
+                const velocity = 75 + Math.random() * 145;
+                particle.style.setProperty('--tx', `calc(-50% + ${Math.cos(angle) * velocity}px)`);
+                particle.style.setProperty('--ty', `calc(-50% + ${Math.sin(angle) * velocity}px)`);
+                particle.style.setProperty('--rot', `${Math.random() * 360}deg`);
+
+                document.body.appendChild(particle);
+                TimerManager.schedule(() => particle.remove(), 950);
+            }
+        }
+
+        /* =====================================================================
+           8. HUB RENDERING & QA UNLOCK CONTROLS
+           ===================================================================== */
+        function updateQaButtonUI() {
+            const qaBtn = document.getElementById('btn-qa-unlock');
+            if (!qaBtn) return;
+            qaBtn.textContent = GameState.qaUnlockAll ? '🔓 QA: Unlock All (ON)' : '🔓 QA: Unlock All (OFF)';
+            qaBtn.classList.toggle('bg-amber-600', GameState.qaUnlockAll);
+            qaBtn.classList.toggle('hover:bg-amber-500', GameState.qaUnlockAll);
+            qaBtn.classList.toggle('bg-indigo-600', !GameState.qaUnlockAll);
+            qaBtn.classList.toggle('hover:bg-indigo-500', !GameState.qaUnlockAll);
+        }
+
+        function renderHub() {
+            const masteryPill = document.getElementById('hub-mastery-pill');
+            if (masteryPill) {
+                masteryPill.textContent = `⭐ ${GameState.masteredConcepts.size} / 50 Concepts Mastered`;
+            }
+
+            updateQaButtonUI();
+
+            const container = document.getElementById('map-nodes');
+            if (!container) return;
+            container.textContent = '';
+
+            allLevelsData.filter(l => l.inCore50).forEach(level => {
+                const isLocked = !GameState.qaUnlockAll && level.id > GameState.unlockedLevel;
+                const masteredInLevel = level.questions.filter(q => GameState.masteredConcepts.has(q.conceptNumber)).length;
+                const isComplete = masteredInLevel === level.questions.length;
+
+                const btn = document.createElement('button');
+                btn.type = 'button';
+                btn.className = `game-btn p-4 sm:p-6 rounded-3xl border-4 border-white text-left flex items-center gap-3.5 sm:gap-5 w-full ${
+                    isLocked
+                        ? 'bg-slate-200 level-locked text-slate-400'
+                        : isComplete
+                            ? 'bg-emerald-50 hover:bg-emerald-100/90 shadow-lg ring-2 ring-emerald-300'
+                            : 'bg-white hover:bg-emerald-50/70 shadow-lg'
+                }`;
+
+                const iconDiv = document.createElement('div');
+                iconDiv.className = 'text-4xl sm:text-5xl drop-shadow-sm shrink-0';
+                iconDiv.textContent = isLocked ? '🔒' : level.icon;
+
+                const infoDiv = document.createElement('div');
+                infoDiv.className = 'flex-1 min-w-0';
+
+                const titleRow = document.createElement('div');
+                titleRow.className = 'flex items-center justify-between gap-2';
+
+                const titleEl = document.createElement('div');
+                titleEl.className = 'text-lg sm:text-2xl text-slate-800 truncate serif-heading';
+                titleEl.textContent = level.title;
+
+                const starBadge = document.createElement('span');
+                starBadge.className = `text-xs font-extrabold px-2.5 py-0.5 rounded-full shrink-0 ${
+                    isComplete ? 'bg-amber-200 text-amber-900' : 'bg-slate-100 text-slate-600'
+                }`;
+                starBadge.textContent = `${masteredInLevel}/${level.questions.length} ⭐`;
+
+                titleRow.appendChild(titleEl);
+                titleRow.appendChild(starBadge);
+
+                const subEl = document.createElement('div');
+                subEl.className = `text-xs sm:text-sm font-extrabold uppercase tracking-wide mt-1 truncate ${
+                    isLocked ? 'text-slate-400' : 'text-emerald-700'
+                }`;
+                subEl.textContent = isLocked ? 'Complete previous level to unlock' : level.subject;
+
+                infoDiv.appendChild(titleRow);
+                infoDiv.appendChild(subEl);
+
+                btn.appendChild(iconDiv);
+                btn.appendChild(infoDiv);
+
+                if (!isLocked) {
+                    btn.addEventListener('click', () => loadLevel(level, false));
+                }
+                container.appendChild(btn);
+            });
+        }
+
+        /* =====================================================================
+           9. LEVEL PLAY SCREEN & MASTERY-DRIVEN STAR RENDERER
+           ===================================================================== */
+        function renderLevelStars(level) {
+            const progressContainer = document.getElementById('level-progress');
+            if (!progressContainer) return;
+            progressContainer.textContent = '';
+
+            level.questions.forEach((q, idx) => {
+                const isMastered = GameState.masteredConcepts.has(q.conceptNumber);
+                const isCurrent = idx === GameState.currentQuestionIndex;
+                const star = document.createElement('span');
+                star.textContent = '⭐';
+                star.className = `text-xs sm:text-xl leading-none ${
+                    isMastered ? 'star-filled text-amber-400' : 'star-empty text-slate-300'
+                } ${isCurrent ? 'star-current' : ''}`;
+                star.setAttribute('aria-label', isMastered ? 'Mastered' : 'Not yet mastered');
+                progressContainer.appendChild(star);
+            });
+        }
+
+        function loadLevel(level, isNextQuestion = false) {
+            TimerManager.clearAll();
+            SpeechEngine.stop();
+
+            GameState.currentLevelObj = level;
+            GameState.currentScreen = 'level';
+            GameState.questionSolved = false;
+            GameState.isAdvancing = false;
+
+            const nextBtn = document.getElementById('btn-next-question');
+            if (nextBtn) nextBtn.disabled = false;
+
+            if (!isNextQuestion) {
+                GameState.currentQuestionIndex = 0;
+                document.getElementById('screen-hub').classList.replace('slide-in-right', 'slide-out-left');
+                document.getElementById('screen-level').classList.replace('slide-out-right', 'slide-in-right');
+            }
+
+            const currentQ = level.questions[GameState.currentQuestionIndex];
+
+            // Mastery-driven stars + subtle active-question ring for clear replays
+            renderLevelStars(level);
+
+            // Step indicator & concept visibility pill
+            const stepPill = document.getElementById('question-step-pill');
+            if (stepPill) {
+                stepPill.textContent = `Q ${GameState.currentQuestionIndex + 1}/${level.questions.length}`;
+            }
+
+            const badge = document.getElementById('concept-badge');
+            if (badge) {
+                badge.textContent = `Concept #${currentQ.conceptNumber} • ${currentQ.conceptName}`;
+            }
+
+            // Prompt, visual icon, and native wildlife SVG host
+            document.getElementById('level-instruction').textContent = currentQ.instruction;
+            document.getElementById('level-visual').textContent = currentQ.visualEmoji;
+
+            const charEl = document.getElementById('level-character');
+            mountTemplate(charEl, level.characterId);
+            charEl.className = 'animate-float transform origin-bottom filter drop-shadow-xl';
+
+            // Reset feedback banners
+            const hintBanner = document.getElementById('feedback-hint-banner');
+            if (hintBanner) hintBanner.classList.add('hidden');
+            const celebPanel = document.getElementById('celebration-panel');
+            if (celebPanel) celebPanel.classList.add('hidden');
+
+            // Render 3 Fisher-Yates shuffled tactile pastel cards
+            const optionsContainer = document.getElementById('level-options');
+            optionsContainer.textContent = '';
+
+            const pastelPalettes = [
+                'bg-emerald-50 border-emerald-300 text-emerald-950',
+                'bg-sky-50 border-sky-300 text-sky-950',
+                'bg-amber-50 border-amber-300 text-amber-950'
+            ];
+
+            const shuffledOptions = shuffleArray(currentQ.options);
+
+            shuffledOptions.forEach((optText, idx) => {
+                const row = document.createElement('div');
+                row.className = 'flex items-stretch gap-2 sm:gap-3 w-full';
+
+                const baseClass = `option-answer-btn game-btn ${pastelPalettes[idx % pastelPalettes.length]} hover:brightness-95 font-bold text-sm sm:text-xl py-3.5 px-4 sm:py-5 sm:px-7 rounded-3xl border-4 flex-1 min-h-[76px] sm:min-h-[88px] whitespace-normal break-words leading-snug flex items-center justify-center shadow-md text-center`;
+
+                const btn = document.createElement('button');
+                btn.type = 'button';
+                btn.className = baseClass;
+                btn.dataset.baseClass = baseClass;
+                btn.dataset.cooldown = 'false';
+                btn.dataset.silentClick = 'true';
+
+                const labelSpan = document.createElement('span');
+                labelSpan.textContent = optText;
+                btn.appendChild(labelSpan);
+
+                btn.addEventListener('click', () => handleAnswerSelection(optText, level, btn));
+
+                const ttsBtn = document.createElement('button');
+                ttsBtn.type = 'button';
+                ttsBtn.dataset.silentClick = 'true';
+                ttsBtn.className = 'option-tts-btn game-btn bg-sky-100 hover:bg-sky-200 border-sky-300 text-sky-900 rounded-3xl border-4 px-3.5 sm:px-5 flex items-center justify-center text-xl sm:text-3xl shadow-md shrink-0';
+                ttsBtn.title = 'Listen to this choice';
+                ttsBtn.setAttribute('aria-label', 'Listen to choice: ' + optText);
+                ttsBtn.textContent = '🔊';
+                ttsBtn.addEventListener('click', e => {
+                    e.stopPropagation();
+                    if (GameState.questionSolved) return;
+                    SpeechEngine.toggleSpeak(optText, btn);
+                });
+
+                row.appendChild(btn);
+                row.appendChild(ttsBtn);
+                optionsContainer.appendChild(row);
+            });
+
+            const playArea = document.getElementById('level-playarea');
+            if (playArea) playArea.scrollTop = 0;
+
+            // Read the field scenario aloud automatically on load
+            SpeechEngine.speak(currentQ.instruction, document.getElementById('instruction-box'));
+        }
+
+        /* =====================================================================
+           10. ANSWER VALIDATION (Double-Tap Protected + Diagnostic / Germane CLT)
+           ===================================================================== */
+        function handleAnswerSelection(selectedText, level, btnElement) {
+            if (GameState.questionSolved) return;
+            const currentQ = level.questions[GameState.currentQuestionIndex];
+
+            if (selectedText === currentQ.correctAnswer) {
+                GameState.questionSolved = true;
+
+                // Record true mastery & immediately light up earned star
+                GameState.masteredConcepts.add(currentQ.conceptNumber);
+                if (GameState.currentQuestionIndex === level.questions.length - 1 && GameState.unlockedLevel === level.id && level.id < 10) {
+                    GameState.unlockedLevel = level.id + 1;
+                }
+                GameState.save();
+                renderLevelStars(level);
+
+                SoundManager.playSuccess();
+
+                // Lock option buttons cleanly and clear any lingering wrong-tap highlights
+                const optionsContainer = document.getElementById('level-options');
+                optionsContainer.querySelectorAll('.option-answer-btn').forEach(el => {
+                    el.disabled = true;
+                    if (el !== btnElement && el.dataset.baseClass) {
+                        el.className = el.dataset.baseClass;
+                        el.dataset.cooldown = 'false';
+                    }
+                });
+                optionsContainer.querySelectorAll('.option-tts-btn').forEach(el => {
+                    el.disabled = true;
+                });
+
+                // Highlight winning card in celebratory emerald
+                btnElement.className = 'option-answer-btn game-btn bg-emerald-600 border-emerald-700 text-white font-extrabold text-sm sm:text-xl py-3.5 px-4 sm:py-5 sm:px-7 rounded-3xl border-4 flex-1 min-h-[76px] sm:min-h-[88px] whitespace-normal break-words leading-snug flex items-center justify-center shadow-2xl text-center scale-[1.02]';
+
+                // Hide any previous diagnostic Field Clue
+                const hintBanner = document.getElementById('feedback-hint-banner');
+                if (hintBanner) hintBanner.classList.add('hidden');
+
+                // Burst celebratory confetti from button center
+                const rect = btnElement.getBoundingClientRect();
+                burstSportsConfetti(rect.left + rect.width / 2, rect.top + rect.height / 2);
+
+                // Make native wildlife host bounce joyfully
+                const charEl = document.getElementById('level-character');
+                if (charEl) {
+                    charEl.classList.remove('animate-float', 'error-shake');
+                    charEl.classList.add('animate-bounce-fast');
+                }
+
+                // Reveal Germane Schema Takeaway + Big Tactile "Next!" Button
+                const celebPanel = document.getElementById('celebration-panel');
+                const celebMsg = document.getElementById('celebration-msg');
+                const nextBtn = document.getElementById('btn-next-question');
+
+                const isLastInLevel = GameState.currentQuestionIndex === level.questions.length - 1;
+                if (celebMsg) celebMsg.textContent = currentQ.successMsg;
+                if (nextBtn) {
+                    nextBtn.textContent = isLastInLevel
+                        ? (level.id === 10 ? 'Grand Finale! 👑' : 'Complete Level! 🏅')
+                        : 'Next Field Inquiry! ➡️';
+                }
+                if (celebPanel) {
+                    celebPanel.classList.remove('hidden');
+                    TimerManager.schedule(() => {
+                        celebPanel.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                    }, 120);
+                }
+
+                // Speak the Germane Schema Takeaway aloud
+                SpeechEngine.speak(currentQ.successMsg, celebPanel);
+            } else {
+                // Double-tap wrong-answer protection using dataset.baseClass & dataset.cooldown
+                if (btnElement.dataset.cooldown === 'true') return;
+                btnElement.dataset.cooldown = 'true';
+
+                SoundManager.playError();
+
+                btnElement.className = 'option-answer-btn game-btn bg-rose-500 border-rose-600 text-white font-bold text-sm sm:text-xl py-3.5 px-4 sm:py-5 sm:px-7 rounded-3xl border-4 flex-1 min-h-[76px] sm:min-h-[88px] whitespace-normal break-words leading-snug flex items-center justify-center shadow-md text-center';
+
+                TimerManager.schedule(() => {
+                    if (!GameState.questionSolved && btnElement.dataset.baseClass) {
+                        btnElement.className = btnElement.dataset.baseClass;
+                    }
+                    btnElement.dataset.cooldown = 'false';
+                }, 650);
+
+                // Gentle wobble on native wildlife host
+                const charEl = document.getElementById('level-character');
+                if (charEl) {
+                    charEl.classList.remove('animate-float');
+                    void charEl.offsetWidth;
+                    charEl.classList.add('error-shake');
+                    TimerManager.schedule(() => {
+                        if (!GameState.questionSolved) {
+                            charEl.classList.remove('error-shake');
+                            charEl.classList.add('animate-float');
+                        }
+                    }, 440);
+                }
+
+                // Show Diagnostic Field Clue banner + speak clue
+                const hintBanner = document.getElementById('feedback-hint-banner');
+                const hintText = document.getElementById('feedback-hint-text');
+                if (hintText) hintText.textContent = currentQ.hint;
+                if (hintBanner) hintBanner.classList.remove('hidden');
+
+                SpeechEngine.speak(currentQ.hint, hintBanner);
+            }
+        }
+
+        function advanceAfterRightAnswer() {
+            if (GameState.isAdvancing) return;
+            const level = GameState.currentLevelObj;
+            if (!level) return;
+
+            GameState.isAdvancing = true;
+            const nextBtn = document.getElementById('btn-next-question');
+            if (nextBtn) nextBtn.disabled = true;
+
+            TimerManager.clearAll();
+            SpeechEngine.stop();
+
+            if (GameState.currentQuestionIndex < level.questions.length - 1) {
+                GameState.currentQuestionIndex++;
+                loadLevel(level, true);
+            } else if (level.id === 10) {
+                const finaleModal = document.getElementById('modal-finale');
+                const finaleBox = document.getElementById('finale-box');
+                mountTemplate(document.getElementById('finale-mascot'), 'svg-kakapo');
+                finaleModal.classList.remove('hidden');
+                TimerManager.schedule(() => finaleBox.classList.remove('scale-95'), 20);
+                burstSportsConfetti(window.innerWidth / 2, window.innerHeight / 3);
+                SpeechEngine.speak('Tino pai rawa atu! You mastered all fifty Global Sports Science concepts with Kākāpō! You are a Master Movement Scientist across Aotearoa!');
+            } else {
+                const successModal = document.getElementById('modal-success');
+                const successBox = document.getElementById('success-box');
+                document.getElementById('success-title').textContent = `Ka pai! ${level.title} Mastered!`;
+                document.getElementById('success-msg').textContent = 'You completed 5 more Sports Science field inquiries! Ready for the next expedition?';
+                successModal.classList.remove('hidden');
+                TimerManager.schedule(() => successBox.classList.remove('scale-95'), 20);
+                SpeechEngine.speak('Ka pai! Level mastered! Ready for the next Sports Science expedition?');
+            }
+        }
+
+        function closeAllModalsDefensively() {
+            document.getElementById('success-box').classList.add('scale-95');
+            document.getElementById('modal-success').classList.add('hidden');
+            document.getElementById('finale-box').classList.add('scale-95');
+            document.getElementById('modal-finale').classList.add('hidden');
+            document.getElementById('educator-box').classList.add('scale-95');
+            document.getElementById('modal-educator').classList.add('hidden');
+            document.getElementById('modal-reset-confirm').classList.add('hidden');
+        }
+
+        function returnToHub() {
+            TimerManager.clearAll();
+            SpeechEngine.stop();
+            closeAllModalsDefensively();
+            GameState.currentScreen = 'hub';
+            GameState.questionSolved = false;
+            GameState.isAdvancing = false;
+            document.getElementById('screen-level').classList.replace('slide-in-right', 'slide-out-right');
+            document.getElementById('screen-hub').classList.replace('slide-out-left', 'slide-in-right');
+            renderHub();
+        }
+
+        /* =====================================================================
+           11. SINGLE-BOUND EVENT LISTENERS & WINDOW.ONLOAD BOOTSTRAP
+           ===================================================================== */
+        window.onload = function () {
+            GameState.load();
+
+            // Mount Flagship Kākāpō on Hub Header
+            mountTemplate(document.getElementById('hub-mascot'), 'svg-kakapo');
+
+            // Initialize Respectful Single-Voice Audio Engine
+            if ('speechSynthesis' in window) {
+                window.speechSynthesis.onvoiceschanged = () => SpeechEngine.loadVoices();
+                SpeechEngine.loadVoices();
+            }
+
+            // Navigation buttons
+            document.getElementById('btn-back').addEventListener('click', returnToHub);
+            document.getElementById('btn-next-question').addEventListener('click', advanceAfterRightAnswer);
+
+            document.getElementById('btn-next-level').addEventListener('click', () => {
+                document.getElementById('success-box').classList.add('scale-95');
+                document.getElementById('modal-success').classList.add('hidden');
+                returnToHub();
+            });
+
+            document.getElementById('btn-finale-map').addEventListener('click', () => {
+                document.getElementById('finale-box').classList.add('scale-95');
+                document.getElementById('modal-finale').classList.add('hidden');
+                returnToHub();
+            });
+
+            // Unified Global Read-Aloud Toggle (Stops ANY active speech immediately; otherwise reads active panel)
+            document.getElementById('btn-speech').addEventListener('click', () => {
+                if (SpeechEngine.isSpeaking) {
+                    SpeechEngine.stop();
+                    return;
+                }
+                if (GameState.currentScreen === 'hub') {
+                    SpeechEngine.speak(
+                        document.getElementById('hub-instruction').textContent,
+                        document.getElementById('hub-banner')
+                    );
+                } else if (GameState.currentScreen === 'level' && GameState.currentLevelObj) {
+                    const q = GameState.currentLevelObj.questions[GameState.currentQuestionIndex];
+                    const textToRead = GameState.questionSolved ? q.successMsg : q.instruction;
+                    const targetEl = GameState.questionSolved
+                        ? document.getElementById('celebration-panel')
+                        : document.getElementById('instruction-box');
+                    SpeechEngine.speak(textToRead, targetEl);
+                }
+            });
+
+            const instructionBox = document.getElementById('instruction-box');
+            const handleInstructionTap = () => {
+                if (GameState.currentScreen === 'level' && GameState.currentLevelObj) {
+                    const q = GameState.currentLevelObj.questions[GameState.currentQuestionIndex];
+                    SpeechEngine.toggleSpeak(q.instruction, instructionBox);
+                }
+            };
+            instructionBox.addEventListener('click', handleInstructionTap);
+            instructionBox.addEventListener('keydown', e => {
+                if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault();
+                    handleInstructionTap();
+                }
+            });
+
+            // Ages 10-12 Fluent Speech Pacing toggle (0.96x / 0.84x / 1.08x)
+            document.getElementById('btn-speed').addEventListener('click', () => {
+                const mode = SpeechEngine.cyclePacing();
+                document.getElementById('speed-icon').textContent = mode.icon;
+                document.getElementById('speed-label').textContent = mode.label;
+                document.getElementById('btn-speed').title = mode.title;
+
+                if (GameState.currentScreen === 'hub') {
+                    SpeechEngine.speak(
+                        document.getElementById('hub-instruction').textContent,
+                        document.getElementById('hub-banner')
+                    );
+                } else if (GameState.currentScreen === 'level' && GameState.currentLevelObj) {
+                    const q = GameState.currentLevelObj.questions[GameState.currentQuestionIndex];
+                    const textToRead = GameState.questionSolved ? q.successMsg : q.instruction;
+                    const targetEl = GameState.questionSolved
+                        ? document.getElementById('celebration-panel')
+                        : instructionBox;
+                    SpeechEngine.speak(textToRead, targetEl);
+                }
+            });
+
+            // Mobile scroll cue smooth scroll
+            document.getElementById('btn-scroll-cue').addEventListener('click', () => {
+                const playArea = document.getElementById('level-playarea');
+                const optionsEl = document.getElementById('level-options');
+                if (playArea && optionsEl) {
+                    playArea.scrollTo({ top: Math.max(0, optionsEl.offsetTop - 20), behavior: 'smooth' });
+                }
+            });
+
+            // Decoupled SFX & Background Music controls
+            document.getElementById('btn-sfx').addEventListener('click', () => SoundManager.toggleSfx());
+            document.getElementById('btn-music').addEventListener('click', () => SoundManager.toggleMusic());
+
+            // Global click SFX respecting data-silent-click="true"
+            document.body.addEventListener('click', e => {
+                const btn = e.target.closest('.game-btn');
+                if (!btn) return;
+                if (btn.dataset.silentClick === 'true' || btn.id === 'btn-sfx' || btn.id === 'btn-music') return;
+                SoundManager.playClick();
+            });
+
+            // Educator Notes Modal & Voice Selector
+            document.getElementById('btn-educator').addEventListener('click', () => {
+                SpeechEngine.stop();
+                SpeechEngine.loadVoices();
+                const modal = document.getElementById('modal-educator');
+                const box = document.getElementById('educator-box');
+                modal.classList.remove('hidden');
+                TimerManager.schedule(() => box.classList.remove('scale-95'), 15);
+            });
+
+            document.getElementById('btn-close-educator').addEventListener('click', () => {
+                SpeechEngine.stop();
+                document.getElementById('educator-box').classList.add('scale-95');
+                document.getElementById('modal-educator').classList.add('hidden');
+            });
+
+            document.getElementById('voice-selector').addEventListener('change', e => {
+                const chosen = SpeechEngine.voices.find(v => v.voiceURI === e.target.value);
+                if (chosen) {
+                    SpeechEngine.selectedVoice = chosen;
+                    SpeechEngine.userLockedVoice = true;
+                    SpeechEngine.updateVoiceBadge();
+                }
+            });
+
+            document.getElementById('btn-test-voice').addEventListener('click', () => {
+                SpeechEngine.toggleSpeak(
+                    'Kia ora! Kākāpō says ka pai! Let us analyse VO₂ max oxygen transport, Hauora, and 9–11 hours of athletic recovery across Aotearoa.',
+                    document.getElementById('btn-test-voice')
+                );
+            });
+
+            // Toggleable QA Unlock All & Custom Reset Confirmation Modal
+            document.getElementById('btn-qa-unlock').addEventListener('click', () => {
+                GameState.qaUnlockAll = !GameState.qaUnlockAll;
+                renderHub();
+            });
+
+            document.getElementById('btn-reset-progress').addEventListener('click', () => {
+                SpeechEngine.stop();
+                document.getElementById('modal-reset-confirm').classList.remove('hidden');
+            });
+
+            document.getElementById('btn-cancel-reset').addEventListener('click', () => {
+                document.getElementById('modal-reset-confirm').classList.add('hidden');
+            });
+
+            document.getElementById('btn-confirm-reset').addEventListener('click', () => {
+                SpeechEngine.stop();
+                document.getElementById('modal-reset-confirm').classList.add('hidden');
+                GameState.reset();
+                renderHub();
+            });
+
+            // Keyboard Escape support for non-blocking modals (Educator & Reset Confirm)
+            document.addEventListener('keydown', e => {
+                if (e.key !== 'Escape') return;
+                const educatorModal = document.getElementById('modal-educator');
+                const resetModal = document.getElementById('modal-reset-confirm');
+                if (resetModal && !resetModal.classList.contains('hidden')) {
+                    resetModal.classList.add('hidden');
+                } else if (educatorModal && !educatorModal.classList.contains('hidden')) {
+                    SpeechEngine.stop();
+                    document.getElementById('educator-box').classList.add('scale-95');
+                    educatorModal.classList.add('hidden');
+                }
+            });
+
+            renderHub();
+        };
+    </script>
+</body>
+</html>
